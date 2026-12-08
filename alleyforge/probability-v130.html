@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>뒷골목 대장간 강화 확률 정보 · Alley Forge Enhancement Odds</title>
+<style>
+  :root { --bg: #ffffff; --fg: #1b1d22; --sub: #5b6170; --line: #e3e5ea; --accent: #b0301f; --head: #f4f5f7; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #111318; --fg: #e8e9ec; --sub: #a3a8b4; --line: #2a2e37; --accent: #ff7a63; --head: #1a1d24; } }
+  html { background: var(--bg); }
+  body { margin: 0 auto; max-width: 820px; padding: 32px 16px 64px; color: var(--fg); background: var(--bg);
+         font: 16px/1.7 -apple-system, "Segoe UI", "Noto Sans KR", "Apple SD Gothic Neo", sans-serif; }
+  h1 { font-size: 1.5rem; margin: 0 0 4px; }
+  h2 { font-size: 1.1rem; margin: 28px 0 6px; }
+  .meta { color: var(--sub); font-size: .9rem; margin: 0 0 20px; }
+  .wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; font-variant-numeric: tabular-nums; }
+  th, td { border-bottom: 1px solid var(--line); padding: 6px 8px; text-align: right; white-space: nowrap; }
+  th { background: var(--head); font-weight: 600; }
+  th:first-child, td:first-child { text-align: left; }
+  ul { padding-left: 1.3em; }
+  li { margin: 6px 0; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<p class="meta">1.3.0 · <a href="probability.html">1.3.1</a></p>
+<p class="meta">한국어 · <a href="probability-v130.en.html" lang="en">English</a> · <a href="probability-v130.zh-Hant.html" lang="zh-Hant-TW">繁體中文</a></p>
+<h1>뒷골목 대장간 강화 확률 정보</h1>
+<p class="meta">기준일: 2026년 12월 8일 · 게임 버전 1.3.0 · PAITITI GAMES</p>
+<p>1.3.0 업데이트 적용 후의 확률입니다. 사용 중인 앱의 버전을 먼저 확인하세요. 이전 1.2.0 확률 정보：<a href="probability-v120.html">1.2.0</a></p>
+<p>강화 결과는 확률로 정해집니다. 게임 안 강화 칸에 현재 장비의 성공·유지·하락·파괴 확률이 표시됩니다. 1.3.0에서는 새 게임의 강화 안전 보정을 없애고, 대장장이 숙련 Lv.1–50을 도입했습니다. 처음부터 +0에서도 파괴될 수 있으며, 숙련보다 높은 강화를 시도할수록 더 어렵습니다.</p>
+<h2>대장장이 성장과 최대 레벨</h2>
+<ul>
+<li>실제로 완료된 강화 1회마다 결과와 관계없이 숙련 경험치 1을 얻습니다. 성공·유지·하락·파괴 모두 같습니다. 방치 수익이나 시도하지 않은 강화로는 경험치를 얻지 않습니다.</li>
+<li>Lv.1에서 시작해 Lv.50에서 성장이 끝납니다. 레벨 L의 누적 필요 경험치는 (L−1)×(L+3)입니다. Lv.10: 117회, Lv.25: 672회, Lv.50: 2,597회. 이사해도 유지됩니다.</li>
+<li>기존 저장은 누적 일반 강화 횟수와 내 무기 강화 횟수를 합쳐 숙련으로 인정합니다(최대 2,597). 기존 골드·구매·장비·기록은 유지됩니다.</li>
+<li>숙련이 오를수록 성공률의 불리함과 추가 파괴·하락 위험이 줄고, Lv.50에서 추가 불리함이 사라집니다. 이후 숙련을 무한히 올려 확률을 더 높일 수 없습니다. 비전·특성·재련·연속 실패 보정은 별도로 적용됩니다.</li>
+<li>첫 의뢰 90건의 납품 골드·명성 지원은 남아 있습니다(최대 골드 ×3, 명성 ×2에서 감소). 강화 성공률이나 파괴 확률에는 안전 보정이 붙지 않습니다.</li>
+</ul>
+<p>상품과 보상형 광고가 강화 1회의 확률에 구매 전용 보너스를 붙이지는 않습니다. 에너지는 시도 횟수를 늘리고, 실제 강화마다 누구나 같은 숙련 1을 얻습니다. 수호 부적은 파괴 후 선택해 장비를 같은 단계로 되돌립니다. 낮은 단계에서도 최소 1개를 씁니다(광고 반값은 올림).</p>
+<h2>일반 의뢰 강화 확률</h2>
+<p>비전·특성·망치 재련·연속 실패 보정이 없는 상태입니다. +10 이상은 미재련 배율 ×0.35가 이미 포함됩니다. Lv.1·10·25·50의 모든 단계를 아래에서 확인할 수 있습니다. 표는 소수점 넷째 자리까지 반올림하며, 반올림으로 합계가 미세하게 달라질 수 있습니다.</p>
+<details open><summary>대장장이 Lv.1</summary>
+<div class="wrap"><table><thead><tr><th>강화</th><th>성공</th><th>그중 대성공(+2)</th><th>유지</th><th>하락(−1)</th><th>파괴</th><th>에너지</th><th>지키는 부적</th></tr></thead><tbody>
+<tr><td>+0 → +1</td><td>64.8%</td><td>6.48%</td><td>28.7%</td><td>0%</td><td>6.5%</td><td>1</td><td>1</td></tr>
+<tr><td>+1 → +2</td><td>61.2%</td><td>6.12%</td><td>32%</td><td>0%</td><td>6.8%</td><td>1</td><td>1</td></tr>
+<tr><td>+2 → +3</td><td>56.16%</td><td>5.616%</td><td>36.84%</td><td>0%</td><td>7%</td><td>1</td><td>1</td></tr>
+<tr><td>+3 → +4</td><td>28.8%</td><td>2.88%</td><td>52.5%</td><td>9%</td><td>9.7%</td><td>1</td><td>1</td></tr>
+<tr><td>+4 → +5</td><td>17.856%</td><td>1.7856%</td><td>53.644%</td><td>16%</td><td>12.5%</td><td>1</td><td>1</td></tr>
+<tr><td>+5 → +6</td><td>11.9631%</td><td>1.1963%</td><td>48.7369%</td><td>24%</td><td>15.3%</td><td>1</td><td>1</td></tr>
+<tr><td>+6 → +7</td><td>8.28%</td><td>0.828%</td><td>44.72%</td><td>29%</td><td>18%</td><td>1</td><td>1</td></tr>
+<tr><td>+7 → +8</td><td>6.0632%</td><td>0.6063%</td><td>38.4368%</td><td>33%</td><td>22.5%</td><td>2</td><td>1</td></tr>
+<tr><td>+8 → +9</td><td>4.4509%</td><td>0.4451%</td><td>31.5491%</td><td>37%</td><td>27%</td><td>2</td><td>1</td></tr>
+<tr><td>+9 → +10</td><td>3.3408%</td><td>0.3341%</td><td>27.6592%</td><td>39%</td><td>30%</td><td>2</td><td>2</td></tr>
+<tr><td>+10 → +11</td><td>0.864%</td><td>0.0864%</td><td>25.136%</td><td>41%</td><td>33%</td><td>3</td><td>2</td></tr>
+<tr><td>+11 → +12</td><td>0.6828%</td><td>0.0683%</td><td>21.3172%</td><td>42%</td><td>36%</td><td>3</td><td>2</td></tr>
+<tr><td>+12 → +13</td><td>0.5336%</td><td>0.0534%</td><td>17.4664%</td><td>43%</td><td>39%</td><td>3</td><td>3</td></tr>
+<tr><td>+13 → +14</td><td>0.4086%</td><td>0.0409%</td><td>13.5914%</td><td>44%</td><td>42%</td><td>4</td><td>3</td></tr>
+<tr><td>+14 → +15</td><td>0.3024%</td><td>0.0302%</td><td>10.6976%</td><td>44%</td><td>45%</td><td>4</td><td>3</td></tr>
+<tr><td>+15 → +16</td><td>0.211%</td><td>0.0211%</td><td>7.789%</td><td>44%</td><td>48%</td><td>4</td><td>4</td></tr>
+<tr><td>+16 → +17</td><td>0.1534%</td><td>0.0153%</td><td>4.8466%</td><td>44%</td><td>51%</td><td>5</td><td>4</td></tr>
+<tr><td>+17 → +18</td><td>0.1029%</td><td>0.0103%</td><td>1.8971%</td><td>44%</td><td>54%</td><td>5</td><td>4</td></tr>
+<tr><td>+18 → +19</td><td>0.0678%</td><td>0.0068%</td><td>0%</td><td>42.9322%</td><td>57%</td><td>5</td><td>5</td></tr>
+<tr><td>+19 → +20</td><td>0.0458%</td><td>0%</td><td>0%</td><td>38.9542%</td><td>61%</td><td>6</td><td>5</td></tr>
+</tbody></table></div></details>
+<details><summary>대장장이 Lv.10</summary>
+<div class="wrap"><table><thead><tr><th>강화</th><th>성공</th><th>그중 대성공(+2)</th><th>유지</th><th>하락(−1)</th><th>파괴</th><th>에너지</th><th>지키는 부적</th></tr></thead><tbody>
+<tr><td>+0 → +1</td><td>69.4286%</td><td>6.9429%</td><td>25.1735%</td><td>0%</td><td>5.398%</td><td>1</td><td>1</td></tr>
+<tr><td>+1 → +2</td><td>65.5714%</td><td>6.5571%</td><td>28.7306%</td><td>0%</td><td>5.698%</td><td>1</td><td>1</td></tr>
+<tr><td>+2 → +3</td><td>60.1714%</td><td>6.0171%</td><td>33.9306%</td><td>0%</td><td>5.898%</td><td>1</td><td>1</td></tr>
+<tr><td>+3 → +4</td><td>54%</td><td>5.4%</td><td>33.902%</td><td>6%</td><td>6.098%</td><td>1</td><td>1</td></tr>
+<tr><td>+4 → +5</td><td>47.8286%</td><td>4.7829%</td><td>35.7735%</td><td>10%</td><td>6.398%</td><td>1</td><td>1</td></tr>
+<tr><td>+5 → +6</td><td>25.838%</td><td>2.5838%</td><td>47.9743%</td><td>17.449%</td><td>8.7388%</td><td>1</td><td>1</td></tr>
+<tr><td>+6 → +7</td><td>15.9523%</td><td>1.5952%</td><td>48.1702%</td><td>24.898%</td><td>10.9796%</td><td>1</td><td>1</td></tr>
+<tr><td>+7 → +8</td><td>10.8777%</td><td>1.0878%</td><td>42.755%</td><td>31.3469%</td><td>15.0204%</td><td>2</td><td>1</td></tr>
+<tr><td>+8 → +9</td><td>7.6047%</td><td>0.7605%</td><td>37.9871%</td><td>35.3469%</td><td>19.0612%</td><td>2</td><td>1</td></tr>
+<tr><td>+9 → +10</td><td>5.5085%</td><td>0.5509%</td><td>33.0425%</td><td>37.3469%</td><td>24.102%</td><td>2</td><td>2</td></tr>
+<tr><td>+10 → +11</td><td>1.3866%</td><td>0.1387%</td><td>30.1237%</td><td>39.3469%</td><td>29.1429%</td><td>3</td><td>2</td></tr>
+<tr><td>+11 → +12</td><td>1.0727%</td><td>0.1073%</td><td>26.4375%</td><td>40.3469%</td><td>32.1429%</td><td>3</td><td>2</td></tr>
+<tr><td>+12 → +13</td><td>0.824%</td><td>0.0824%</td><td>22.6862%</td><td>41.3469%</td><td>35.1429%</td><td>3</td><td>3</td></tr>
+<tr><td>+13 → +14</td><td>0.6221%</td><td>0.0622%</td><td>18.8881%</td><td>42.3469%</td><td>38.1429%</td><td>4</td><td>3</td></tr>
+<tr><td>+14 → +15</td><td>0.4549%</td><td>0.0455%</td><td>16.0553%</td><td>42.3469%</td><td>41.1429%</td><td>4</td><td>3</td></tr>
+<tr><td>+15 → +16</td><td>0.3142%</td><td>0.0314%</td><td>13.196%</td><td>42.3469%</td><td>44.1429%</td><td>4</td><td>4</td></tr>
+<tr><td>+16 → +17</td><td>0.2264%</td><td>0.0226%</td><td>10.2838%</td><td>42.3469%</td><td>47.1429%</td><td>5</td><td>4</td></tr>
+<tr><td>+17 → +18</td><td>0.1507%</td><td>0.0151%</td><td>7.3595%</td><td>42.3469%</td><td>50.1429%</td><td>5</td><td>4</td></tr>
+<tr><td>+18 → +19</td><td>0.0987%</td><td>0.0099%</td><td>4.4115%</td><td>42.3469%</td><td>53.1429%</td><td>5</td><td>5</td></tr>
+<tr><td>+19 → +20</td><td>0.0663%</td><td>0%</td><td>0.4439%</td><td>42.3469%</td><td>57.1429%</td><td>6</td><td>5</td></tr>
+</tbody></table></div></details>
+<details><summary>대장장이 Lv.25</summary>
+<div class="wrap"><table><thead><tr><th>강화</th><th>성공</th><th>그중 대성공(+2)</th><th>유지</th><th>하락(−1)</th><th>파괴</th><th>에너지</th><th>지키는 부적</th></tr></thead><tbody>
+<tr><td>+0 → +1</td><td>77.1429%</td><td>7.7143%</td><td>19.2959%</td><td>0%</td><td>3.5612%</td><td>1</td><td>1</td></tr>
+<tr><td>+1 → +2</td><td>72.8571%</td><td>7.2857%</td><td>23.2816%</td><td>0%</td><td>3.8612%</td><td>1</td><td>1</td></tr>
+<tr><td>+2 → +3</td><td>66.8571%</td><td>6.6857%</td><td>29.0816%</td><td>0%</td><td>4.0612%</td><td>1</td><td>1</td></tr>
+<tr><td>+3 → +4</td><td>60%</td><td>6%</td><td>29.7388%</td><td>6%</td><td>4.2612%</td><td>1</td><td>1</td></tr>
+<tr><td>+4 → +5</td><td>53.1429%</td><td>5.3143%</td><td>32.2959%</td><td>10%</td><td>4.5612%</td><td>1</td><td>1</td></tr>
+<tr><td>+5 → +6</td><td>46.2857%</td><td>4.6286%</td><td>33.8531%</td><td>15%</td><td>4.8612%</td><td>1</td><td>1</td></tr>
+<tr><td>+6 → +7</td><td>39.4286%</td><td>3.9429%</td><td>35.5102%</td><td>20%</td><td>5.0612%</td><td>1</td><td>1</td></tr>
+<tr><td>+7 → +8</td><td>34.2857%</td><td>3.4286%</td><td>34.6531%</td><td>24%</td><td>7.0612%</td><td>2</td><td>1</td></tr>
+<tr><td>+8 → +9</td><td>21.0775%</td><td>2.1077%</td><td>39.0552%</td><td>29.5306%</td><td>10.3367%</td><td>2</td><td>1</td></tr>
+<tr><td>+9 → +10</td><td>14.0809%</td><td>1.4081%</td><td>38.2456%</td><td>33.0612%</td><td>14.6122%</td><td>2</td><td>2</td></tr>
+<tr><td>+10 → +11</td><td>3.352%</td><td>0.3352%</td><td>41.1684%</td><td>36.5918%</td><td>18.8878%</td><td>3</td><td>2</td></tr>
+<tr><td>+11 → +12</td><td>2.4895%</td><td>0.249%</td><td>36.7554%</td><td>37.5918%</td><td>23.1633%</td><td>3</td><td>2</td></tr>
+<tr><td>+12 → +13</td><td>1.8536%</td><td>0.1854%</td><td>32.1158%</td><td>38.5918%</td><td>27.4388%</td><td>3</td><td>3</td></tr>
+<tr><td>+13 → +14</td><td>1.3653%</td><td>0.1365%</td><td>27.3286%</td><td>39.5918%</td><td>31.7143%</td><td>4</td><td>3</td></tr>
+<tr><td>+14 → +15</td><td>0.9786%</td><td>0.0979%</td><td>24.7152%</td><td>39.5918%</td><td>34.7143%</td><td>4</td><td>3</td></tr>
+<tr><td>+15 → +16</td><td>0.6648%</td><td>0.0665%</td><td>22.0291%</td><td>39.5918%</td><td>37.7143%</td><td>4</td><td>4</td></tr>
+<tr><td>+16 → +17</td><td>0.4726%</td><td>0.0473%</td><td>19.2213%</td><td>39.5918%</td><td>40.7143%</td><td>5</td><td>4</td></tr>
+<tr><td>+17 → +18</td><td>0.3108%</td><td>0.0311%</td><td>16.3831%</td><td>39.5918%</td><td>43.7143%</td><td>5</td><td>4</td></tr>
+<tr><td>+18 → +19</td><td>0.2016%</td><td>0.0202%</td><td>13.4923%</td><td>39.5918%</td><td>46.7143%</td><td>5</td><td>5</td></tr>
+<tr><td>+19 → +20</td><td>0.1341%</td><td>0%</td><td>9.5598%</td><td>39.5918%</td><td>50.7143%</td><td>6</td><td>5</td></tr>
+</tbody></table></div></details>
+<details><summary>대장장이 Lv.50</summary>
+<div class="wrap"><table><thead><tr><th>강화</th><th>성공</th><th>그중 대성공(+2)</th><th>유지</th><th>하락(−1)</th><th>파괴</th><th>에너지</th><th>지키는 부적</th></tr></thead><tbody>
+<tr><td>+0 → +1</td><td>90%</td><td>9%</td><td>9.5%</td><td>0%</td><td>0.5%</td><td>1</td><td>1</td></tr>
+<tr><td>+1 → +2</td><td>85%</td><td>8.5%</td><td>14.2%</td><td>0%</td><td>0.8%</td><td>1</td><td>1</td></tr>
+<tr><td>+2 → +3</td><td>78%</td><td>7.8%</td><td>21%</td><td>0%</td><td>1%</td><td>1</td><td>1</td></tr>
+<tr><td>+3 → +4</td><td>70%</td><td>7%</td><td>22.8%</td><td>6%</td><td>1.2%</td><td>1</td><td>1</td></tr>
+<tr><td>+4 → +5</td><td>62%</td><td>6.2%</td><td>26.5%</td><td>10%</td><td>1.5%</td><td>1</td><td>1</td></tr>
+<tr><td>+5 → +6</td><td>54%</td><td>5.4%</td><td>29.2%</td><td>15%</td><td>1.8%</td><td>1</td><td>1</td></tr>
+<tr><td>+6 → +7</td><td>46%</td><td>4.6%</td><td>32%</td><td>20%</td><td>2%</td><td>1</td><td>1</td></tr>
+<tr><td>+7 → +8</td><td>40%</td><td>4%</td><td>32%</td><td>24%</td><td>4%</td><td>2</td><td>1</td></tr>
+<tr><td>+8 → +9</td><td>34%</td><td>3.4%</td><td>32%</td><td>28%</td><td>6%</td><td>2</td><td>1</td></tr>
+<tr><td>+9 → +10</td><td>29%</td><td>2.9%</td><td>32%</td><td>30%</td><td>9%</td><td>2</td><td>2</td></tr>
+<tr><td>+10 → +11</td><td>8.4%</td><td>0.84%</td><td>47.6%</td><td>32%</td><td>12%</td><td>3</td><td>2</td></tr>
+<tr><td>+11 → +12</td><td>7.35%</td><td>0.735%</td><td>44.65%</td><td>33%</td><td>15%</td><td>3</td><td>2</td></tr>
+<tr><td>+12 → +13</td><td>6.3%</td><td>0.63%</td><td>41.7%</td><td>34%</td><td>18%</td><td>3</td><td>3</td></tr>
+<tr><td>+13 → +14</td><td>5.25%</td><td>0.525%</td><td>38.75%</td><td>35%</td><td>21%</td><td>4</td><td>3</td></tr>
+<tr><td>+14 → +15</td><td>4.2%</td><td>0.42%</td><td>36.8%</td><td>35%</td><td>24%</td><td>4</td><td>3</td></tr>
+<tr><td>+15 → +16</td><td>3.15%</td><td>0.315%</td><td>34.85%</td><td>35%</td><td>27%</td><td>4</td><td>4</td></tr>
+<tr><td>+16 → +17</td><td>2.45%</td><td>0.245%</td><td>32.55%</td><td>35%</td><td>30%</td><td>5</td><td>4</td></tr>
+<tr><td>+17 → +18</td><td>1.75%</td><td>0.175%</td><td>30.25%</td><td>35%</td><td>33%</td><td>5</td><td>4</td></tr>
+<tr><td>+18 → +19</td><td>1.225%</td><td>0.1225%</td><td>27.775%</td><td>35%</td><td>36%</td><td>5</td><td>5</td></tr>
+<tr><td>+19 → +20</td><td>0.875%</td><td>0%</td><td>24.125%</td><td>35%</td><td>40%</td><td>6</td><td>5</td></tr>
+</tbody></table></div></details>
+<ul>
+<li>성공·유지·하락·파괴의 실제 합은 100%입니다. 대성공은 성공 안의 10%이며 별도로 더하지 않습니다. +19→+20에는 대성공이 없습니다. 일반 의뢰의 최대 강화는 +20입니다.</li>
+<li>에너지는 해당 단계 강화 1회의 비용입니다. 지키는 부적은 그 단계에서 파괴된 장비를 그대로 복구하는 비용입니다. 마법 모루의 자동 수익은 이 숙련 표를 적용하지 않습니다.</li>
+</ul>
+<h2>숙련과 다른 확률 보정의 적용</h2>
+<ul>
+<li>숙련 진행도 t=(Lv−1)/49, 견습 몫 n=1−t, 도전 기준 F=3+floor((Lv−1)×12/49), 초과 단계 o=max(현재 강화+1−F,0). F는 강제 상한이 아니며 낮은 레벨에서도 도전할 수 있습니다.</li>
+<li>성공=min(기본 성공×재련 배율+비전·특성 보너스+연속 실패 횟수×0.02,1)×(0.72+0.28t)/(1+0.75on). 파괴=(기본 파괴+(0.06+0.025×min(o,6))n)×파괴 감소 배율. 하락=기본 하락+0.03×min(o,3)n.</li>
+<li>성공·하락·파괴 합이 1을 넘으면 초과분만큼 하락부터, 그다음 파괴를 줄입니다. 유지는 남은 몫입니다. 기본 표는 위 Lv.50 표에서 재련 구간의 ×0.35를 되돌린 값입니다.</li>
+<li>망치 재련: +10~+13은 마수 비늘, +14부터는 용린. 재련 배율은 ×0.35→0.5→0.65→0.8→0.9→1입니다. 담금질 비전은 하나마다 성공 +2%p, 장인의 손 특성은 단계마다 +1%p(이후 숙련 배율 적용).</li>
+<li>불똥 막이 비전은 하나마다 파괴 확률에 ×0.85를 곱합니다. 튼튼한 모루 특성은 단계당 8%를 합산해 줄이므로 최종 파괴 배율은 (1−0.08×특성 레벨)×0.85^(익힌 불똥 막이 수)입니다. 같은 장비의 연속 실패 보정은 최대 5회이며 성공하면 초기화됩니다. 최종 적용 수치는 항상 게임 안에서 확인하세요.</li>
+</ul>
+<h2 id="my-weapon">내 무기 (명예의 전당, 1.2.0 부터)</h2>
+<p>1.3.0에서도 내 무기 서버 확률과 비용은 1.2.0 그대로입니다. 서버가 확정한 강화 1회는 일반 의뢰와 같은 숙련 경험치 1을 주지만, 숙련 레벨이 아래 서버 확률을 바꾸지는 않습니다.</p>
+<p>「내 무기」는 손님 의뢰와 따로, 플레이어가 무기 종류를 골라 직접 만들고 +30 까지 강화하는 무기입니다. 기록은 명예의 전당(대장간끼리 겨루는 순위)에 오릅니다.</p>
+<ul>
+  <li><strong>결과는 서버가 정합니다.</strong> 강화를 누르면 명예의 전당 서버가 아래 확률로 결과를 정해 저장하고, 게임은 그 결과를 보여 줍니다. 앱을 끄거나 저장을 되돌려도 결과는 바뀌지 않습니다.</li>
+  <li><strong>수호 부적 · 되돌리기 없음.</strong> 내 무기에는 수호 부적, 하락 · 파괴 취소, 다시 굴리기, 이전 상태 복구를 쓸 수 없습니다. 부서지면 그 무기는 끝나고(최고 기록은 남습니다) 새로 만듭니다.</li>
+  <li><strong>누구나 같은 확률.</strong> 대장장이 숙련 · 비전 · 특성 · 망치 재련 · 연속 실패 보정 · 대성공이 내 무기에는 붙지 않습니다. 광고와 구매도 이 확률을 바꾸지 않습니다.</li>
+  <li><strong>비용</strong>은 명예 금고(의뢰를 끝낼 때 받은 골드의 30% 만큼 따로 쌓이는 골드, 한 건에 상한 있음)에서 냅니다. 아래 "금고 비용"은 지금 자리의 새 무기 값의 몇 배인지입니다. 만들 때는 20배. 강화 에너지도 씁니다.</li>
+  <li>+21 ~ +25 는 「초월」, +26 ~ +30 은 「태초」 등급입니다.</li>
+</ul>
+<div class="wrap">
+<table>
+  <thead>
+    <tr><th>강화</th><th>성공</th><th>유지</th><th>하락(−1)</th><th>파괴</th><th>금고 비용(배)</th><th>에너지</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>+0 → +1</td><td>90%</td><td>10%</td><td>0%</td><td>0%</td><td>0.5</td><td>1</td></tr>
+    <tr><td>+1 → +2</td><td>85%</td><td>15%</td><td>0%</td><td>0%</td><td>0.65</td><td>1</td></tr>
+    <tr><td>+2 → +3</td><td>80%</td><td>20%</td><td>0%</td><td>0%</td><td>0.85</td><td>1</td></tr>
+    <tr><td>+3 → +4</td><td>75%</td><td>22%</td><td>3%</td><td>0%</td><td>1.1</td><td>1</td></tr>
+    <tr><td>+4 → +5</td><td>70%</td><td>25%</td><td>5%</td><td>0%</td><td>1.43</td><td>1</td></tr>
+    <tr><td>+5 → +6</td><td>64%</td><td>29%</td><td>7%</td><td>0%</td><td>1.86</td><td>1</td></tr>
+    <tr><td>+6 → +7</td><td>58%</td><td>33.7%</td><td>8%</td><td>0.3%</td><td>2.41</td><td>1</td></tr>
+    <tr><td>+7 → +8</td><td>52%</td><td>38.5%</td><td>9%</td><td>0.5%</td><td>3.14</td><td>2</td></tr>
+    <tr><td>+8 → +9</td><td>46%</td><td>43.3%</td><td>10%</td><td>0.7%</td><td>4.08</td><td>2</td></tr>
+    <tr><td>+9 → +10</td><td>40%</td><td>48.1%</td><td>11%</td><td>0.9%</td><td>5.3</td><td>2</td></tr>
+    <tr><td>+10 → +11</td><td>34%</td><td>52.9%</td><td>12%</td><td>1.1%</td><td>6.89</td><td>3</td></tr>
+    <tr><td>+11 → +12</td><td>29%</td><td>56.7%</td><td>13%</td><td>1.3%</td><td>8.96</td><td>3</td></tr>
+    <tr><td>+12 → +13</td><td>25%</td><td>59.5%</td><td>14%</td><td>1.5%</td><td>11.65</td><td>3</td></tr>
+    <tr><td>+13 → +14</td><td>21%</td><td>62.3%</td><td>15%</td><td>1.7%</td><td>15.14</td><td>4</td></tr>
+    <tr><td>+14 → +15</td><td>18%</td><td>64.1%</td><td>16%</td><td>1.9%</td><td>19.69</td><td>4</td></tr>
+    <tr><td>+15 → +16</td><td>15%</td><td>65.9%</td><td>17%</td><td>2.1%</td><td>25.59</td><td>4</td></tr>
+    <tr><td>+16 → +17</td><td>12%</td><td>67.7%</td><td>18%</td><td>2.3%</td><td>33.27</td><td>5</td></tr>
+    <tr><td>+17 → +18</td><td>9.5%</td><td>69%</td><td>19%</td><td>2.5%</td><td>43.25</td><td>5</td></tr>
+    <tr><td>+18 → +19</td><td>7.5%</td><td>69.8%</td><td>20%</td><td>2.7%</td><td>56.23</td><td>5</td></tr>
+    <tr><td>+19 → +20</td><td>5.5%</td><td>71.5%</td><td>20%</td><td>3%</td><td>73.1</td><td>6</td></tr>
+    <tr><td>+20 → +21</td><td>1.2%</td><td>75.8%</td><td>20%</td><td>3%</td><td>95.02</td><td>6</td></tr>
+    <tr><td>+21 → +22</td><td>1%</td><td>75.8%</td><td>20%</td><td>3.2%</td><td>123.53</td><td>6</td></tr>
+    <tr><td>+22 → +23</td><td>0.9%</td><td>75.7%</td><td>20%</td><td>3.4%</td><td>160.59</td><td>7</td></tr>
+    <tr><td>+23 → +24</td><td>0.8%</td><td>75.6%</td><td>20%</td><td>3.6%</td><td>208.77</td><td>7</td></tr>
+    <tr><td>+24 → +25</td><td>0.7%</td><td>75.5%</td><td>20%</td><td>3.8%</td><td>271.4</td><td>7</td></tr>
+    <tr><td>+25 → +26</td><td>0.6%</td><td>72.9%</td><td>22%</td><td>4.5%</td><td>352.82</td><td>8</td></tr>
+    <tr><td>+26 → +27</td><td>0.5%</td><td>72.5%</td><td>22%</td><td>5%</td><td>458.67</td><td>8</td></tr>
+    <tr><td>+27 → +28</td><td>0.4%</td><td>72.1%</td><td>22%</td><td>5.5%</td><td>596.27</td><td>8</td></tr>
+    <tr><td>+28 → +29</td><td>0.35%</td><td>71.65%</td><td>22%</td><td>6%</td><td>775.15</td><td>9</td></tr>
+    <tr><td>+29 → +30</td><td>0.3%</td><td>71.2%</td><td>22%</td><td>6.5%</td><td>1007.69</td><td>9</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>문의</h2>
+<p>PAITITI GAMES · <a href="mailto:paititiplay@gmail.com">paititiplay@gmail.com</a> · <a href="privacy.html">개인정보처리방침</a> · <a href="terms.html">이용약관</a></p>
+</body>
+</html>
