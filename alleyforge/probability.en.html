@@ -27,92 +27,131 @@
 <body>
 <p class="meta"><a href="probability.html" lang="ko">한국어</a> · English · <a href="probability.zh-Hant.html" lang="zh-Hant-TW">繁體中文</a></p>
 <h1>Alley Forge Enhancement Odds</h1>
-<p class="meta">As of December 8, 2026 (game version 1.2.0) · PAITITI GAMES</p>
-
-<p>In Alley Forge, enhancement results are random. The enhancement panel in the Game always shows, as numbers and bars, the Success, Stay, Drop and Destroy odds that apply to your current item. The table below shows the odds in the starting state, with no Arts, Traits or Hammer Refining learned (after a new game's Early Boost has ended).</p>
-<p>Enhancement became much harder in 1.0.0. Drops start at +3, destruction starts at +6, and above +15 the Success odds are below 3%.</p>
-<p>Products sold in the Game (Enhance Energy, Guardian Charms and the Forge Starter Pack) and rewarded ads <strong>do not change enhancement odds</strong>. Energy is spent to attempt an enhancement, and Guardian Charms bring a destroyed item back at the same level (you choose to use them after the item is destroyed).</p>
-
-<h2>Odds by level (starting state)</h2>
-<div class="wrap">
-<table>
-  <thead>
-    <tr><th>Enhancement</th><th>Success</th><th>of which Great Success (+2)</th><th>Stay</th><th>Drop (−1)</th><th>Destroy</th><th>Energy</th><th>Charms to keep</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>+0 → +1</td><td>90%</td><td>9%</td><td>10%</td><td>0%</td><td>0%</td><td>1</td><td>-</td></tr>
-    <tr><td>+1 → +2</td><td>85%</td><td>8.5%</td><td>15%</td><td>0%</td><td>0%</td><td>1</td><td>-</td></tr>
-    <tr><td>+2 → +3</td><td>78%</td><td>7.8%</td><td>22%</td><td>0%</td><td>0%</td><td>1</td><td>-</td></tr>
-    <tr><td>+3 → +4</td><td>70%</td><td>7%</td><td>24%</td><td>6%</td><td>0%</td><td>1</td><td>-</td></tr>
-    <tr><td>+4 → +5</td><td>62%</td><td>6.2%</td><td>28%</td><td>10%</td><td>0%</td><td>1</td><td>-</td></tr>
-    <tr><td>+5 → +6</td><td>54%</td><td>5.4%</td><td>31%</td><td>15%</td><td>0%</td><td>1</td><td>-</td></tr>
-    <tr><td>+6 → +7</td><td>46%</td><td>4.6%</td><td>32%</td><td>20%</td><td>2%</td><td>1</td><td>1</td></tr>
-    <tr><td>+7 → +8</td><td>40%</td><td>4%</td><td>32%</td><td>24%</td><td>4%</td><td>2</td><td>1</td></tr>
-    <tr><td>+8 → +9</td><td>34%</td><td>3.4%</td><td>32%</td><td>28%</td><td>6%</td><td>2</td><td>1</td></tr>
-    <tr><td>+9 → +10</td><td>29%</td><td>2.9%</td><td>32%</td><td>30%</td><td>9%</td><td>2</td><td>2</td></tr>
-    <tr><td>+10 → +11</td><td>8.4%</td><td>0.84%</td><td>47.6%</td><td>32%</td><td>12%</td><td>3</td><td>2</td></tr>
-    <tr><td>+11 → +12</td><td>7.35%</td><td>0.73%</td><td>44.65%</td><td>33%</td><td>15%</td><td>3</td><td>2</td></tr>
-    <tr><td>+12 → +13</td><td>6.3%</td><td>0.63%</td><td>41.7%</td><td>34%</td><td>18%</td><td>3</td><td>3</td></tr>
-    <tr><td>+13 → +14</td><td>5.25%</td><td>0.53%</td><td>38.75%</td><td>35%</td><td>21%</td><td>4</td><td>3</td></tr>
-    <tr><td>+14 → +15</td><td>4.2%</td><td>0.42%</td><td>36.8%</td><td>35%</td><td>24%</td><td>4</td><td>3</td></tr>
-    <tr><td>+15 → +16</td><td>3.15%</td><td>0.32%</td><td>34.85%</td><td>35%</td><td>27%</td><td>4</td><td>4</td></tr>
-    <tr><td>+16 → +17</td><td>2.45%</td><td>0.25%</td><td>32.55%</td><td>35%</td><td>30%</td><td>5</td><td>4</td></tr>
-    <tr><td>+17 → +18</td><td>1.75%</td><td>0.17%</td><td>30.25%</td><td>35%</td><td>33%</td><td>5</td><td>4</td></tr>
-    <tr><td>+18 → +19</td><td>1.23%</td><td>0.12%</td><td>27.78%</td><td>35%</td><td>36%</td><td>5</td><td>5</td></tr>
-    <tr><td>+19 → +20</td><td>0.87%</td><td>-</td><td>24.12%</td><td>35%</td><td>40%</td><td>6</td><td>5</td></tr>
-  </tbody>
-</table>
-</div>
+<p class="meta">As of December 8, 2026 · Game version 1.3.0 · PAITITI GAMES</p>
+<p>These odds apply after updating to 1.3.0. Check your installed app version first. Previous 1.2.0 odds：<a href="probability-v120.en.html">1.2.0</a></p>
+<p>Enhancement results are random. The in-game panel shows the current Success, Stay, Drop and Destroy odds. Version 1.3.0 removes the new-game safety bonus and introduces Smith Mastery, Lv.1–50. Items can break even at +0. Attempts beyond your current mastery become much harder.</p>
+<h2>Smith progression and level cap</h2>
 <ul>
-  <li>Success, Stay, Drop and Destroy add up to 100%. Great Success (+2 at once) is a share of the Success odds (10% of Success) and does not occur at +19.</li>
-  <li>Energy: the Enhance Energy spent on one enhancement attempt at that level. Charms to keep: the number of Guardian Charms needed to keep the item at its level if it is destroyed at that level (half if you watch an ad).</li>
-  <li>+10 to +13 is the Beast Scale refining range and +14 and above is the Dragon Scale refining range, so before refining the Success odds are multiplied by ×0.35 (see "Hammer Refining" below).</li>
+<li>Each completed enhancement attempt earns 1 Mastery XP, whether it succeeds, stays, drops or destroys the item. Idle income and attempts that were not made give no XP.</li>
+<li>Start at Lv.1 and finish progression at Lv.50. Total XP for level L is (L−1)×(L+3): 117 attempts for Lv.10, 672 for Lv.25, and 2,597 for Lv.50. Moving the forge preserves mastery.</li>
+<li>Existing saves receive credit for their recorded normal and My Weapon attempts combined, capped at 2,597. Gold, purchases, equipment and records are preserved.</li>
+<li>Higher mastery reduces the success penalty and extra destruction/drop risk. These additional penalties end at Lv.50; mastery cannot raise odds indefinitely. Arts, Traits, Refining and consecutive-failure bonuses still apply separately.</li>
+<li>Delivery gold and fame support remains for the first 90 requests, declining from up to ×3 gold and ×2 fame. There is no early safety adjustment to success or destruction odds.</li>
 </ul>
-
-
-<h2>Early Boost (roughly the first 10 minutes of a new game)</h2>
-<p>When you start a new game, enhancement is easier for the first 90 Requests. The boost shrinks by the same amount with each Request you complete and reaches 0 at the 90th; after that, the odds are as in the table above.</p>
+<p>Products and rewarded ads add no purchase-exclusive bonus to the odds of an individual attempt. Energy allows more attempts; every actual attempt grants the same 1 XP to everyone. Guardian Charms optionally restore a destroyed item at its current level, costing at least 1 even at low stages (ad half-price rounds up).</p>
+<h2>Normal request enhancement odds</h2>
+<p>No Arts, Traits, Hammer Refining or consecutive-failure bonus. Stages +10 and above already include the unrefined ×0.35 multiplier. All stages for Lv.1, 10, 25 and 50 are listed below. Percentages are rounded to four decimal places, so displayed totals may differ slightly.</p>
+<details open><summary>Smith Lv.1</summary>
+<div class="wrap"><table><thead><tr><th>Enhancement</th><th>Success</th><th>of which Great (+2)</th><th>Stay</th><th>Drop (−1)</th><th>Destroy</th><th>Energy</th><th>Restore charms</th></tr></thead><tbody>
+<tr><td>+0 → +1</td><td>64.8%</td><td>6.48%</td><td>28.7%</td><td>0%</td><td>6.5%</td><td>1</td><td>1</td></tr>
+<tr><td>+1 → +2</td><td>61.2%</td><td>6.12%</td><td>32%</td><td>0%</td><td>6.8%</td><td>1</td><td>1</td></tr>
+<tr><td>+2 → +3</td><td>56.16%</td><td>5.616%</td><td>36.84%</td><td>0%</td><td>7%</td><td>1</td><td>1</td></tr>
+<tr><td>+3 → +4</td><td>28.8%</td><td>2.88%</td><td>52.5%</td><td>9%</td><td>9.7%</td><td>1</td><td>1</td></tr>
+<tr><td>+4 → +5</td><td>17.856%</td><td>1.7856%</td><td>53.644%</td><td>16%</td><td>12.5%</td><td>1</td><td>1</td></tr>
+<tr><td>+5 → +6</td><td>11.9631%</td><td>1.1963%</td><td>48.7369%</td><td>24%</td><td>15.3%</td><td>1</td><td>1</td></tr>
+<tr><td>+6 → +7</td><td>8.28%</td><td>0.828%</td><td>44.72%</td><td>29%</td><td>18%</td><td>1</td><td>1</td></tr>
+<tr><td>+7 → +8</td><td>6.0632%</td><td>0.6063%</td><td>38.4368%</td><td>33%</td><td>22.5%</td><td>2</td><td>1</td></tr>
+<tr><td>+8 → +9</td><td>4.4509%</td><td>0.4451%</td><td>31.5491%</td><td>37%</td><td>27%</td><td>2</td><td>1</td></tr>
+<tr><td>+9 → +10</td><td>3.3408%</td><td>0.3341%</td><td>27.6592%</td><td>39%</td><td>30%</td><td>2</td><td>2</td></tr>
+<tr><td>+10 → +11</td><td>0.864%</td><td>0.0864%</td><td>25.136%</td><td>41%</td><td>33%</td><td>3</td><td>2</td></tr>
+<tr><td>+11 → +12</td><td>0.6828%</td><td>0.0683%</td><td>21.3172%</td><td>42%</td><td>36%</td><td>3</td><td>2</td></tr>
+<tr><td>+12 → +13</td><td>0.5336%</td><td>0.0534%</td><td>17.4664%</td><td>43%</td><td>39%</td><td>3</td><td>3</td></tr>
+<tr><td>+13 → +14</td><td>0.4086%</td><td>0.0409%</td><td>13.5914%</td><td>44%</td><td>42%</td><td>4</td><td>3</td></tr>
+<tr><td>+14 → +15</td><td>0.3024%</td><td>0.0302%</td><td>10.6976%</td><td>44%</td><td>45%</td><td>4</td><td>3</td></tr>
+<tr><td>+15 → +16</td><td>0.211%</td><td>0.0211%</td><td>7.789%</td><td>44%</td><td>48%</td><td>4</td><td>4</td></tr>
+<tr><td>+16 → +17</td><td>0.1534%</td><td>0.0153%</td><td>4.8466%</td><td>44%</td><td>51%</td><td>5</td><td>4</td></tr>
+<tr><td>+17 → +18</td><td>0.1029%</td><td>0.0103%</td><td>1.8971%</td><td>44%</td><td>54%</td><td>5</td><td>4</td></tr>
+<tr><td>+18 → +19</td><td>0.0678%</td><td>0.0068%</td><td>0%</td><td>42.9322%</td><td>57%</td><td>5</td><td>5</td></tr>
+<tr><td>+19 → +20</td><td>0.0458%</td><td>0%</td><td>0%</td><td>38.9542%</td><td>61%</td><td>6</td><td>5</td></tr>
+</tbody></table></div></details>
+<details><summary>Smith Lv.10</summary>
+<div class="wrap"><table><thead><tr><th>Enhancement</th><th>Success</th><th>of which Great (+2)</th><th>Stay</th><th>Drop (−1)</th><th>Destroy</th><th>Energy</th><th>Restore charms</th></tr></thead><tbody>
+<tr><td>+0 → +1</td><td>69.4286%</td><td>6.9429%</td><td>25.1735%</td><td>0%</td><td>5.398%</td><td>1</td><td>1</td></tr>
+<tr><td>+1 → +2</td><td>65.5714%</td><td>6.5571%</td><td>28.7306%</td><td>0%</td><td>5.698%</td><td>1</td><td>1</td></tr>
+<tr><td>+2 → +3</td><td>60.1714%</td><td>6.0171%</td><td>33.9306%</td><td>0%</td><td>5.898%</td><td>1</td><td>1</td></tr>
+<tr><td>+3 → +4</td><td>54%</td><td>5.4%</td><td>33.902%</td><td>6%</td><td>6.098%</td><td>1</td><td>1</td></tr>
+<tr><td>+4 → +5</td><td>47.8286%</td><td>4.7829%</td><td>35.7735%</td><td>10%</td><td>6.398%</td><td>1</td><td>1</td></tr>
+<tr><td>+5 → +6</td><td>25.838%</td><td>2.5838%</td><td>47.9743%</td><td>17.449%</td><td>8.7388%</td><td>1</td><td>1</td></tr>
+<tr><td>+6 → +7</td><td>15.9523%</td><td>1.5952%</td><td>48.1702%</td><td>24.898%</td><td>10.9796%</td><td>1</td><td>1</td></tr>
+<tr><td>+7 → +8</td><td>10.8777%</td><td>1.0878%</td><td>42.755%</td><td>31.3469%</td><td>15.0204%</td><td>2</td><td>1</td></tr>
+<tr><td>+8 → +9</td><td>7.6047%</td><td>0.7605%</td><td>37.9871%</td><td>35.3469%</td><td>19.0612%</td><td>2</td><td>1</td></tr>
+<tr><td>+9 → +10</td><td>5.5085%</td><td>0.5509%</td><td>33.0425%</td><td>37.3469%</td><td>24.102%</td><td>2</td><td>2</td></tr>
+<tr><td>+10 → +11</td><td>1.3866%</td><td>0.1387%</td><td>30.1237%</td><td>39.3469%</td><td>29.1429%</td><td>3</td><td>2</td></tr>
+<tr><td>+11 → +12</td><td>1.0727%</td><td>0.1073%</td><td>26.4375%</td><td>40.3469%</td><td>32.1429%</td><td>3</td><td>2</td></tr>
+<tr><td>+12 → +13</td><td>0.824%</td><td>0.0824%</td><td>22.6862%</td><td>41.3469%</td><td>35.1429%</td><td>3</td><td>3</td></tr>
+<tr><td>+13 → +14</td><td>0.6221%</td><td>0.0622%</td><td>18.8881%</td><td>42.3469%</td><td>38.1429%</td><td>4</td><td>3</td></tr>
+<tr><td>+14 → +15</td><td>0.4549%</td><td>0.0455%</td><td>16.0553%</td><td>42.3469%</td><td>41.1429%</td><td>4</td><td>3</td></tr>
+<tr><td>+15 → +16</td><td>0.3142%</td><td>0.0314%</td><td>13.196%</td><td>42.3469%</td><td>44.1429%</td><td>4</td><td>4</td></tr>
+<tr><td>+16 → +17</td><td>0.2264%</td><td>0.0226%</td><td>10.2838%</td><td>42.3469%</td><td>47.1429%</td><td>5</td><td>4</td></tr>
+<tr><td>+17 → +18</td><td>0.1507%</td><td>0.0151%</td><td>7.3595%</td><td>42.3469%</td><td>50.1429%</td><td>5</td><td>4</td></tr>
+<tr><td>+18 → +19</td><td>0.0987%</td><td>0.0099%</td><td>4.4115%</td><td>42.3469%</td><td>53.1429%</td><td>5</td><td>5</td></tr>
+<tr><td>+19 → +20</td><td>0.0663%</td><td>0%</td><td>0.4439%</td><td>42.3469%</td><td>57.1429%</td><td>6</td><td>5</td></tr>
+</tbody></table></div></details>
+<details><summary>Smith Lv.25</summary>
+<div class="wrap"><table><thead><tr><th>Enhancement</th><th>Success</th><th>of which Great (+2)</th><th>Stay</th><th>Drop (−1)</th><th>Destroy</th><th>Energy</th><th>Restore charms</th></tr></thead><tbody>
+<tr><td>+0 → +1</td><td>77.1429%</td><td>7.7143%</td><td>19.2959%</td><td>0%</td><td>3.5612%</td><td>1</td><td>1</td></tr>
+<tr><td>+1 → +2</td><td>72.8571%</td><td>7.2857%</td><td>23.2816%</td><td>0%</td><td>3.8612%</td><td>1</td><td>1</td></tr>
+<tr><td>+2 → +3</td><td>66.8571%</td><td>6.6857%</td><td>29.0816%</td><td>0%</td><td>4.0612%</td><td>1</td><td>1</td></tr>
+<tr><td>+3 → +4</td><td>60%</td><td>6%</td><td>29.7388%</td><td>6%</td><td>4.2612%</td><td>1</td><td>1</td></tr>
+<tr><td>+4 → +5</td><td>53.1429%</td><td>5.3143%</td><td>32.2959%</td><td>10%</td><td>4.5612%</td><td>1</td><td>1</td></tr>
+<tr><td>+5 → +6</td><td>46.2857%</td><td>4.6286%</td><td>33.8531%</td><td>15%</td><td>4.8612%</td><td>1</td><td>1</td></tr>
+<tr><td>+6 → +7</td><td>39.4286%</td><td>3.9429%</td><td>35.5102%</td><td>20%</td><td>5.0612%</td><td>1</td><td>1</td></tr>
+<tr><td>+7 → +8</td><td>34.2857%</td><td>3.4286%</td><td>34.6531%</td><td>24%</td><td>7.0612%</td><td>2</td><td>1</td></tr>
+<tr><td>+8 → +9</td><td>21.0775%</td><td>2.1077%</td><td>39.0552%</td><td>29.5306%</td><td>10.3367%</td><td>2</td><td>1</td></tr>
+<tr><td>+9 → +10</td><td>14.0809%</td><td>1.4081%</td><td>38.2456%</td><td>33.0612%</td><td>14.6122%</td><td>2</td><td>2</td></tr>
+<tr><td>+10 → +11</td><td>3.352%</td><td>0.3352%</td><td>41.1684%</td><td>36.5918%</td><td>18.8878%</td><td>3</td><td>2</td></tr>
+<tr><td>+11 → +12</td><td>2.4895%</td><td>0.249%</td><td>36.7554%</td><td>37.5918%</td><td>23.1633%</td><td>3</td><td>2</td></tr>
+<tr><td>+12 → +13</td><td>1.8536%</td><td>0.1854%</td><td>32.1158%</td><td>38.5918%</td><td>27.4388%</td><td>3</td><td>3</td></tr>
+<tr><td>+13 → +14</td><td>1.3653%</td><td>0.1365%</td><td>27.3286%</td><td>39.5918%</td><td>31.7143%</td><td>4</td><td>3</td></tr>
+<tr><td>+14 → +15</td><td>0.9786%</td><td>0.0979%</td><td>24.7152%</td><td>39.5918%</td><td>34.7143%</td><td>4</td><td>3</td></tr>
+<tr><td>+15 → +16</td><td>0.6648%</td><td>0.0665%</td><td>22.0291%</td><td>39.5918%</td><td>37.7143%</td><td>4</td><td>4</td></tr>
+<tr><td>+16 → +17</td><td>0.4726%</td><td>0.0473%</td><td>19.2213%</td><td>39.5918%</td><td>40.7143%</td><td>5</td><td>4</td></tr>
+<tr><td>+17 → +18</td><td>0.3108%</td><td>0.0311%</td><td>16.3831%</td><td>39.5918%</td><td>43.7143%</td><td>5</td><td>4</td></tr>
+<tr><td>+18 → +19</td><td>0.2016%</td><td>0.0202%</td><td>13.4923%</td><td>39.5918%</td><td>46.7143%</td><td>5</td><td>5</td></tr>
+<tr><td>+19 → +20</td><td>0.1341%</td><td>0%</td><td>9.5598%</td><td>39.5918%</td><td>50.7143%</td><td>6</td><td>5</td></tr>
+</tbody></table></div></details>
+<details><summary>Smith Lv.50</summary>
+<div class="wrap"><table><thead><tr><th>Enhancement</th><th>Success</th><th>of which Great (+2)</th><th>Stay</th><th>Drop (−1)</th><th>Destroy</th><th>Energy</th><th>Restore charms</th></tr></thead><tbody>
+<tr><td>+0 → +1</td><td>90%</td><td>9%</td><td>9.5%</td><td>0%</td><td>0.5%</td><td>1</td><td>1</td></tr>
+<tr><td>+1 → +2</td><td>85%</td><td>8.5%</td><td>14.2%</td><td>0%</td><td>0.8%</td><td>1</td><td>1</td></tr>
+<tr><td>+2 → +3</td><td>78%</td><td>7.8%</td><td>21%</td><td>0%</td><td>1%</td><td>1</td><td>1</td></tr>
+<tr><td>+3 → +4</td><td>70%</td><td>7%</td><td>22.8%</td><td>6%</td><td>1.2%</td><td>1</td><td>1</td></tr>
+<tr><td>+4 → +5</td><td>62%</td><td>6.2%</td><td>26.5%</td><td>10%</td><td>1.5%</td><td>1</td><td>1</td></tr>
+<tr><td>+5 → +6</td><td>54%</td><td>5.4%</td><td>29.2%</td><td>15%</td><td>1.8%</td><td>1</td><td>1</td></tr>
+<tr><td>+6 → +7</td><td>46%</td><td>4.6%</td><td>32%</td><td>20%</td><td>2%</td><td>1</td><td>1</td></tr>
+<tr><td>+7 → +8</td><td>40%</td><td>4%</td><td>32%</td><td>24%</td><td>4%</td><td>2</td><td>1</td></tr>
+<tr><td>+8 → +9</td><td>34%</td><td>3.4%</td><td>32%</td><td>28%</td><td>6%</td><td>2</td><td>1</td></tr>
+<tr><td>+9 → +10</td><td>29%</td><td>2.9%</td><td>32%</td><td>30%</td><td>9%</td><td>2</td><td>2</td></tr>
+<tr><td>+10 → +11</td><td>8.4%</td><td>0.84%</td><td>47.6%</td><td>32%</td><td>12%</td><td>3</td><td>2</td></tr>
+<tr><td>+11 → +12</td><td>7.35%</td><td>0.735%</td><td>44.65%</td><td>33%</td><td>15%</td><td>3</td><td>2</td></tr>
+<tr><td>+12 → +13</td><td>6.3%</td><td>0.63%</td><td>41.7%</td><td>34%</td><td>18%</td><td>3</td><td>3</td></tr>
+<tr><td>+13 → +14</td><td>5.25%</td><td>0.525%</td><td>38.75%</td><td>35%</td><td>21%</td><td>4</td><td>3</td></tr>
+<tr><td>+14 → +15</td><td>4.2%</td><td>0.42%</td><td>36.8%</td><td>35%</td><td>24%</td><td>4</td><td>3</td></tr>
+<tr><td>+15 → +16</td><td>3.15%</td><td>0.315%</td><td>34.85%</td><td>35%</td><td>27%</td><td>4</td><td>4</td></tr>
+<tr><td>+16 → +17</td><td>2.45%</td><td>0.245%</td><td>32.55%</td><td>35%</td><td>30%</td><td>5</td><td>4</td></tr>
+<tr><td>+17 → +18</td><td>1.75%</td><td>0.175%</td><td>30.25%</td><td>35%</td><td>33%</td><td>5</td><td>4</td></tr>
+<tr><td>+18 → +19</td><td>1.225%</td><td>0.1225%</td><td>27.775%</td><td>35%</td><td>36%</td><td>5</td><td>5</td></tr>
+<tr><td>+19 → +20</td><td>0.875%</td><td>0%</td><td>24.125%</td><td>35%</td><td>40%</td><td>6</td><td>5</td></tr>
+</tbody></table></div></details>
 <ul>
-  <li>Success odds: up to +30 percentage points (up to 97% in total). Drop and Destroy are reduced by the boost, so at first items do not drop or break.</li>
-  <li>Request delivery rewards start at ×3 gold and ×2 Fame and shrink at the same rate.</li>
-  <li>The enhancement panel in the Game always shows that Early Boost is active, the number of Requests left, and the current odds with the boost applied.</li>
+<li>Success + Stay + Drop + Destroy equals 100% before rounding. Great Success is 10% of Success, not an extra outcome to add. There is no Great Success at +19→+20. Normal requests cap at +20.</li>
+<li>Energy is the cost of one attempt at that stage. Restore charms are the number needed to restore a destroyed item at the same stage. The Magic Anvil idle-income calculation does not use this mastery table.</li>
 </ul>
-<div class="wrap">
-<table>
-  <thead>
-    <tr><th>Enhancement</th><th>Success</th><th>Stay</th><th>Drop</th><th>Destroy</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>+0 → +1</td><td>97%</td><td>3%</td><td>0%</td><td>0%</td></tr>
-    <tr><td>+1 → +2</td><td>97%</td><td>3%</td><td>0%</td><td>0%</td></tr>
-    <tr><td>+2 → +3</td><td>97%</td><td>3%</td><td>0%</td><td>0%</td></tr>
-    <tr><td>+3 → +4</td><td>97%</td><td>3%</td><td>0%</td><td>0%</td></tr>
-    <tr><td>+4 → +5</td><td>92%</td><td>8%</td><td>0%</td><td>0%</td></tr>
-    <tr><td>+5 → +6</td><td>84%</td><td>16%</td><td>0%</td><td>0%</td></tr>
-    <tr><td>+6 → +7</td><td>76%</td><td>24%</td><td>0%</td><td>0%</td></tr>
-    <tr><td>+7 → +8</td><td>70%</td><td>30%</td><td>0%</td><td>0%</td></tr>
-    <tr><td>+8 → +9</td><td>64%</td><td>36%</td><td>0%</td><td>0%</td></tr>
-    <tr><td>+9 → +10</td><td>59%</td><td>41%</td><td>0%</td><td>0%</td></tr>
-  </tbody>
-</table>
-</div>
-<p class="meta">The table above is at the strongest boost (0 Requests completed). Above +10 the boost is added in the same way.</p>
-
-<h2>When the odds change (only through game progress)</h2>
+<h2>How mastery and other modifiers apply</h2>
 <ul>
-  <li><strong>Hammer Refining</strong>: from +10, the Success odds are multiplied by the refining multiplier. By refining level: ×0.35 → ×0.5 → ×0.65 → ×0.8 → ×0.9 → ×1 (Beast Scale refining for +10 to +13, Dragon Scale refining from +14). The table above is before refining (×0.35). The Success odds removed this way move to Stay.</li>
-  <li><strong>Tempering Art</strong> (I to V): +2 percentage points of Success each. <strong>Artisan's Hand</strong> Trait: +1 percentage point per level.</li>
-  <li><strong>Spark Guard</strong> (I to IV): Destroy odds reduced by 15% each. <strong>Sturdy Anvil</strong> Trait: reduced by 8% per level.</li>
-  <li><strong>Failure Streak Bonus</strong>: if failures continue on the same item, the next Success odds rise by +2 percentage points each time (up to 5 times). A success resets it.</li>
-  <li>Whatever the Success odds gain is taken from Stay first, then Drop, then Destroy. Check the odds that currently apply in the enhancement panel in the Game.</li>
+<li>Mastery progress t=(Lv−1)/49; novice share n=1−t; frontier F=3+floor((Lv−1)×12/49); excess o=max(current enhancement+1−F,0). F is not a hard limit: lower-level smiths may still attempt higher stages.</li>
+<li>Success=min(base success×refining multiplier+Arts/Trait bonus+consecutive failures×0.02,1)×(0.72+0.28t)/(1+0.75on). Destroy=(base destruction+(0.06+0.025×min(o,6))n)×destruction multiplier. Drop=base drop+0.03×min(o,3)n.</li>
+<li>If Success + Drop + Destroy exceeds 1, remove the overflow from Drop first, then Destroy. Stay is the remainder. The base table is the Lv.50 table above with the refining ×0.35 reversed where applicable.</li>
+<li>Hammer Refining uses Monster Scales at +10–+13 and Dragon Scales from +14. Multipliers: ×0.35→0.5→0.65→0.8→0.9→1. Each Quenching Art adds 2 percentage points to Success; each Artisan’s Hand Trait level adds 1 point, before the mastery multiplier.</li>
+<li>Each Spark Guard Art multiplies destruction by 0.85. Sturdy Anvil adds an 8% reduction per Trait level: the final multiplier is (1−0.08×Trait level)×0.85^(number of Spark Guard Arts). Consecutive-failure bonuses on the same item cap at 5 failures and reset on success. The in-game panel always shows the final applicable odds.</li>
 </ul>
-
 <h2 id="my-weapon">My Weapon (Hall of Fame, from version 1.2.0)</h2>
+<p>In 1.3.0, My Weapon server odds and costs remain unchanged from 1.2.0. Each server-confirmed attempt earns 1 Mastery XP, as a normal attempt does, but mastery never changes the server odds below.</p>
 <p>"My Weapon" is separate from customer requests: you pick a weapon type, forge it yourself and enhance it up to +30. Its records go to the Hall of Fame, a ranking between forges.</p>
 <ul>
   <li><strong>The server decides the result.</strong> When you hammer, the Hall of Fame server rolls the result with the odds below and stores it; the game only shows it. Closing the app or restoring a save does not change it.</li>
   <li><strong>No Guardian Charms, no undo.</strong> Guardian Charms, cancelling a drop or destroy, rerolls and restoring an earlier state cannot be used on My Weapon. If it is destroyed, that weapon ends (its best record stays) and you forge a new one.</li>
-  <li><strong>The same odds for everyone.</strong> Arts, Traits, Hammer Refining, Early Boost, the failure streak bonus and Great Success do not apply to My Weapon. Ads and purchases do not change these odds.</li>
+  <li><strong>The same odds for everyone.</strong> Arts, Traits, Hammer Refining, Smith Mastery, the failure streak bonus and Great Success do not apply to My Weapon. Ads and purchases do not change these odds.</li>
   <li><strong>Cost</strong> is paid from the Honor Vault (gold set aside separately, equal to 30% of the gold from each finished request, with a cap per request). "Vault cost" below is a multiple of the current value of a new weapon; forging one costs 20×. Enhance Energy is also used.</li>
   <li>+21 to +25 is the "Transcendent" tier and +26 to +30 the "Primordial" tier.</li>
 </ul>
