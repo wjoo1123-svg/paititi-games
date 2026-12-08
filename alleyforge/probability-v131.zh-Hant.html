@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>後巷鐵匠鋪 強化機率資訊</title>
+<style>
+  :root { --bg: #ffffff; --fg: #1b1d22; --sub: #5b6170; --line: #e3e5ea; --accent: #b0301f; --head: #f4f5f7; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #111318; --fg: #e8e9ec; --sub: #a3a8b4; --line: #2a2e37; --accent: #ff7a63; --head: #1a1d24; } }
+  html { background: var(--bg); }
+  body { margin: 0 auto; max-width: 820px; padding: 32px 16px 64px; color: var(--fg); background: var(--bg);
+         font: 16px/1.75 -apple-system, "Segoe UI", "Noto Sans TC", "Microsoft JhengHei", "PingFang TC", sans-serif; }
+  h1 { font-size: 1.5rem; margin: 0 0 4px; }
+  h2 { font-size: 1.1rem; margin: 28px 0 6px; }
+  .meta { color: var(--sub); font-size: .9rem; margin: 0 0 20px; }
+  .wrap { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; font-variant-numeric: tabular-nums; }
+  th, td { border-bottom: 1px solid var(--line); padding: 6px 8px; text-align: right; white-space: nowrap; }
+  th { background: var(--head); font-weight: 600; }
+  th:first-child, td:first-child { text-align: left; }
+  ul { padding-left: 1.3em; }
+  li { margin: 6px 0; }
+  a { color: var(--accent); }
+  [lang|="ko"] { font-family: -apple-system, "Segoe UI", "Noto Sans KR", "Apple SD Gothic Neo", sans-serif; }
+</style>
+</head>
+<body>
+<p class="meta">1.3.1 · <a href="probability.zh-Hant.html">1.4.0</a></p>
+<p class="meta"><a href="probability-v131.html" lang="ko">한국어</a> · <a href="probability-v131.en.html" lang="en">English</a> · 繁體中文</p>
+<h1>後巷鐵匠鋪 強化機率資訊</h1>
+<p><a href="probability-v130.zh-Hant.html">舊版 1.3.0 機率資訊</a></p>
+<p class="meta">基準日：2026年12月8日 · 遊戲版本 1.3.1 · PAITITI GAMES</p>
+<p>以下機率適用於更新至 1.3.1 之後。請先確認目前安裝的版本。舊版 1.2.0 機率資訊：<a href="probability-v120.zh-Hant.html">1.2.0</a></p>
+<p>強化結果由機率決定。遊戲內強化欄會顯示目前的成功、維持、下降與破壞機率。1.3.1 移除新手強化安全加成，新增鐵匠熟練等級 Lv.1–50。即使 +0 也可能破壞；挑戰超出目前熟練程度的強化會更困難。</p>
+<h2>鐵匠成長與等級上限</h2>
+<ul>
+<li>每次實際完成強化，不論成功、維持、下降或破壞，都獲得 1 點熟練經驗。放置收入與未實際進行的強化不會提供經驗。</li>
+<li>從 Lv.1 開始，Lv.50 完成成長。等級 L 所需累積經驗為 (L−1)×(L+3)：Lv.10 為 117 次、Lv.25 為 672 次、Lv.50 為 2,597 次。搬遷後保留熟練度。</li>
+<li>既有存檔會將已記錄的一般強化與「我的武器」強化次數合計計入熟練經驗，上限 2,597。金幣、購買、裝備與紀錄均保留。</li>
+<li>熟練提升會減少成功率懲罰與額外破壞、下降風險。Lv.50 時這些額外不利條件完全消失，之後無法無限提升熟練度來增加機率。秘傳、特性、精煉與連續失敗補正仍分別適用。</li>
+<li>前 90 件委託仍有交付金幣與名聲支援，從最高金幣 ×3、名聲 ×2 逐步減少，但不再對成功或破壞機率提供新手安全補正。</li>
+</ul>
+<p>商品與獎勵廣告不會為單次強化提供付費專屬機率加成。能量可增加嘗試次數，每次實際強化對所有玩家都提供相同的 1 點熟練經驗。守護符可在破壞後選擇將裝備以原階段恢復；低階段也至少需要 1 個（廣告半價向上取整）。</p>
+<h2>一般委託強化機率</h2>
+<p>以下未套用秘傳、特性、鎚子精煉與連續失敗補正。+10 以上已包含未精煉倍率 ×0.35。下列列出 Lv.1、10、25、50 的全部階段。百分比四捨五入至小數點後四位，顯示總和可能略有差異。</p>
+<details open><summary>鐵匠 Lv.1</summary>
+<div class="wrap"><table><thead><tr><th>強化</th><th>成功</th><th>其中大成功（+2）</th><th>維持</th><th>下降（−1）</th><th>破壞</th><th>能量</th><th>恢復所需守護符</th></tr></thead><tbody>
+<tr><td>+0 → +1</td><td>64.8%</td><td>6.48%</td><td>32.2%</td><td>0%</td><td>3%</td><td>1</td><td>1</td></tr>
+<tr><td>+1 → +2</td><td>61.2%</td><td>6.12%</td><td>35.5%</td><td>0%</td><td>3.3%</td><td>1</td><td>1</td></tr>
+<tr><td>+2 → +3</td><td>56.16%</td><td>5.616%</td><td>40.34%</td><td>0%</td><td>3.5%</td><td>1</td><td>1</td></tr>
+<tr><td>+3 → +4</td><td>28.8%</td><td>2.88%</td><td>58%</td><td>9%</td><td>4.2%</td><td>1</td><td>1</td></tr>
+<tr><td>+4 → +5</td><td>17.856%</td><td>1.7856%</td><td>61.144%</td><td>16%</td><td>5%</td><td>1</td><td>1</td></tr>
+<tr><td>+5 → +6</td><td>11.9631%</td><td>1.1963%</td><td>58.2369%</td><td>24%</td><td>5.8%</td><td>1</td><td>1</td></tr>
+<tr><td>+6 → +7</td><td>8.28%</td><td>0.828%</td><td>56.22%</td><td>29%</td><td>6.5%</td><td>1</td><td>1</td></tr>
+<tr><td>+7 → +8</td><td>6.0632%</td><td>0.6063%</td><td>52.9368%</td><td>33%</td><td>8%</td><td>2</td><td>1</td></tr>
+<tr><td>+8 → +9</td><td>4.4509%</td><td>0.4451%</td><td>48.5491%</td><td>37%</td><td>10%</td><td>2</td><td>1</td></tr>
+<tr><td>+9 → +10</td><td>3.3408%</td><td>0.3341%</td><td>46.1592%</td><td>39%</td><td>11.5%</td><td>2</td><td>2</td></tr>
+<tr><td>+10 → +11</td><td>0.864%</td><td>0.0864%</td><td>44.636%</td><td>41%</td><td>13.5%</td><td>3</td><td>2</td></tr>
+<tr><td>+11 → +12</td><td>0.6828%</td><td>0.0683%</td><td>41.8172%</td><td>42%</td><td>15.5%</td><td>3</td><td>2</td></tr>
+<tr><td>+12 → +13</td><td>0.5336%</td><td>0.0534%</td><td>38.9664%</td><td>43%</td><td>17.5%</td><td>3</td><td>3</td></tr>
+<tr><td>+13 → +14</td><td>0.4086%</td><td>0.0409%</td><td>36.0914%</td><td>44%</td><td>19.5%</td><td>4</td><td>3</td></tr>
+<tr><td>+14 → +15</td><td>0.3024%</td><td>0.0302%</td><td>34.1976%</td><td>44%</td><td>21.5%</td><td>4</td><td>3</td></tr>
+<tr><td>+15 → +16</td><td>0.211%</td><td>0.0211%</td><td>33.289%</td><td>44%</td><td>22.5%</td><td>4</td><td>4</td></tr>
+<tr><td>+16 → +17</td><td>0.1534%</td><td>0.0153%</td><td>32.3466%</td><td>44%</td><td>23.5%</td><td>5</td><td>4</td></tr>
+<tr><td>+17 → +18</td><td>0.1029%</td><td>0.0103%</td><td>31.3971%</td><td>44%</td><td>24.5%</td><td>5</td><td>4</td></tr>
+<tr><td>+18 → +19</td><td>0.0678%</td><td>0.0068%</td><td>30.9322%</td><td>44%</td><td>25%</td><td>5</td><td>5</td></tr>
+<tr><td>+19 → +20</td><td>0.0458%</td><td>0%</td><td>30.4542%</td><td>44%</td><td>25.5%</td><td>6</td><td>5</td></tr>
+</tbody></table></div></details>
+<details><summary>鐵匠 Lv.10</summary>
+<div class="wrap"><table><thead><tr><th>強化</th><th>成功</th><th>其中大成功（+2）</th><th>維持</th><th>下降（−1）</th><th>破壞</th><th>能量</th><th>恢復所需守護符</th></tr></thead><tbody>
+<tr><td>+0 → +1</td><td>69.4286%</td><td>6.9429%</td><td>28.0306%</td><td>0%</td><td>2.5408%</td><td>1</td><td>1</td></tr>
+<tr><td>+1 → +2</td><td>65.5714%</td><td>6.5571%</td><td>31.5878%</td><td>0%</td><td>2.8408%</td><td>1</td><td>1</td></tr>
+<tr><td>+2 → +3</td><td>60.1714%</td><td>6.0171%</td><td>36.7878%</td><td>0%</td><td>3.0408%</td><td>1</td><td>1</td></tr>
+<tr><td>+3 → +4</td><td>54%</td><td>5.4%</td><td>36.7592%</td><td>6%</td><td>3.2408%</td><td>1</td><td>1</td></tr>
+<tr><td>+4 → +5</td><td>47.8286%</td><td>4.7829%</td><td>38.6306%</td><td>10%</td><td>3.5408%</td><td>1</td><td>1</td></tr>
+<tr><td>+5 → +6</td><td>25.838%</td><td>2.5838%</td><td>52.4641%</td><td>17.449%</td><td>4.249%</td><td>1</td><td>1</td></tr>
+<tr><td>+6 → +7</td><td>15.9523%</td><td>1.5952%</td><td>54.2926%</td><td>24.898%</td><td>4.8571%</td><td>1</td><td>1</td></tr>
+<tr><td>+7 → +8</td><td>10.8777%</td><td>1.0878%</td><td>51.5101%</td><td>31.3469%</td><td>6.2653%</td><td>2</td><td>1</td></tr>
+<tr><td>+8 → +9</td><td>7.6047%</td><td>0.7605%</td><td>48.8749%</td><td>35.3469%</td><td>8.1735%</td><td>2</td><td>1</td></tr>
+<tr><td>+9 → +10</td><td>5.5085%</td><td>0.5509%</td><td>47.0629%</td><td>37.3469%</td><td>10.0816%</td><td>2</td><td>2</td></tr>
+<tr><td>+10 → +11</td><td>1.3866%</td><td>0.1387%</td><td>46.7767%</td><td>39.3469%</td><td>12.4898%</td><td>3</td><td>2</td></tr>
+<tr><td>+11 → +12</td><td>1.0727%</td><td>0.1073%</td><td>44.0906%</td><td>40.3469%</td><td>14.4898%</td><td>3</td><td>2</td></tr>
+<tr><td>+12 → +13</td><td>0.824%</td><td>0.0824%</td><td>41.3393%</td><td>41.3469%</td><td>16.4898%</td><td>3</td><td>3</td></tr>
+<tr><td>+13 → +14</td><td>0.6221%</td><td>0.0622%</td><td>38.5412%</td><td>42.3469%</td><td>18.4898%</td><td>4</td><td>3</td></tr>
+<tr><td>+14 → +15</td><td>0.4549%</td><td>0.0455%</td><td>36.7084%</td><td>42.3469%</td><td>20.4898%</td><td>4</td><td>3</td></tr>
+<tr><td>+15 → +16</td><td>0.3142%</td><td>0.0314%</td><td>35.8491%</td><td>42.3469%</td><td>21.4898%</td><td>4</td><td>4</td></tr>
+<tr><td>+16 → +17</td><td>0.2264%</td><td>0.0226%</td><td>34.9368%</td><td>42.3469%</td><td>22.4898%</td><td>5</td><td>4</td></tr>
+<tr><td>+17 → +18</td><td>0.1507%</td><td>0.0151%</td><td>34.0126%</td><td>42.3469%</td><td>23.4898%</td><td>5</td><td>4</td></tr>
+<tr><td>+18 → +19</td><td>0.0987%</td><td>0.0099%</td><td>33.5645%</td><td>42.3469%</td><td>23.9898%</td><td>5</td><td>5</td></tr>
+<tr><td>+19 → +20</td><td>0.0663%</td><td>0%</td><td>33.097%</td><td>42.3469%</td><td>24.4898%</td><td>6</td><td>5</td></tr>
+</tbody></table></div></details>
+<details><summary>鐵匠 Lv.25</summary>
+<div class="wrap"><table><thead><tr><th>強化</th><th>成功</th><th>其中大成功（+2）</th><th>維持</th><th>下降（−1）</th><th>破壞</th><th>能量</th><th>恢復所需守護符</th></tr></thead><tbody>
+<tr><td>+0 → +1</td><td>77.1429%</td><td>7.7143%</td><td>21.0816%</td><td>0%</td><td>1.7755%</td><td>1</td><td>1</td></tr>
+<tr><td>+1 → +2</td><td>72.8571%</td><td>7.2857%</td><td>25.0673%</td><td>0%</td><td>2.0755%</td><td>1</td><td>1</td></tr>
+<tr><td>+2 → +3</td><td>66.8571%</td><td>6.6857%</td><td>30.8673%</td><td>0%</td><td>2.2755%</td><td>1</td><td>1</td></tr>
+<tr><td>+3 → +4</td><td>60%</td><td>6%</td><td>31.5245%</td><td>6%</td><td>2.4755%</td><td>1</td><td>1</td></tr>
+<tr><td>+4 → +5</td><td>53.1429%</td><td>5.3143%</td><td>34.0816%</td><td>10%</td><td>2.7755%</td><td>1</td><td>1</td></tr>
+<tr><td>+5 → +6</td><td>46.2857%</td><td>4.6286%</td><td>35.6388%</td><td>15%</td><td>3.0755%</td><td>1</td><td>1</td></tr>
+<tr><td>+6 → +7</td><td>39.4286%</td><td>3.9429%</td><td>37.2959%</td><td>20%</td><td>3.2755%</td><td>1</td><td>1</td></tr>
+<tr><td>+7 → +8</td><td>34.2857%</td><td>3.4286%</td><td>37.4388%</td><td>24%</td><td>4.2755%</td><td>2</td><td>1</td></tr>
+<tr><td>+8 → +9</td><td>21.0775%</td><td>2.1077%</td><td>43.3613%</td><td>29.5306%</td><td>6.0306%</td><td>2</td><td>1</td></tr>
+<tr><td>+9 → +10</td><td>14.0809%</td><td>1.4081%</td><td>45.0721%</td><td>33.0612%</td><td>7.7857%</td><td>2</td><td>2</td></tr>
+<tr><td>+10 → +11</td><td>3.352%</td><td>0.3352%</td><td>50.0153%</td><td>36.5918%</td><td>10.0408%</td><td>3</td><td>2</td></tr>
+<tr><td>+11 → +12</td><td>2.4895%</td><td>0.249%</td><td>47.6227%</td><td>37.5918%</td><td>12.2959%</td><td>3</td><td>2</td></tr>
+<tr><td>+12 → +13</td><td>1.8536%</td><td>0.1854%</td><td>45.0036%</td><td>38.5918%</td><td>14.551%</td><td>3</td><td>3</td></tr>
+<tr><td>+13 → +14</td><td>1.3653%</td><td>0.1365%</td><td>42.2367%</td><td>39.5918%</td><td>16.8061%</td><td>4</td><td>3</td></tr>
+<tr><td>+14 → +15</td><td>0.9786%</td><td>0.0979%</td><td>40.6234%</td><td>39.5918%</td><td>18.8061%</td><td>4</td><td>3</td></tr>
+<tr><td>+15 → +16</td><td>0.6648%</td><td>0.0665%</td><td>39.9372%</td><td>39.5918%</td><td>19.8061%</td><td>4</td><td>4</td></tr>
+<tr><td>+16 → +17</td><td>0.4726%</td><td>0.0473%</td><td>39.1295%</td><td>39.5918%</td><td>20.8061%</td><td>5</td><td>4</td></tr>
+<tr><td>+17 → +18</td><td>0.3108%</td><td>0.0311%</td><td>38.2913%</td><td>39.5918%</td><td>21.8061%</td><td>5</td><td>4</td></tr>
+<tr><td>+18 → +19</td><td>0.2016%</td><td>0.0202%</td><td>37.9005%</td><td>39.5918%</td><td>22.3061%</td><td>5</td><td>5</td></tr>
+<tr><td>+19 → +20</td><td>0.1341%</td><td>0%</td><td>37.4679%</td><td>39.5918%</td><td>22.8061%</td><td>6</td><td>5</td></tr>
+</tbody></table></div></details>
+<details><summary>鐵匠 Lv.50</summary>
+<div class="wrap"><table><thead><tr><th>強化</th><th>成功</th><th>其中大成功（+2）</th><th>維持</th><th>下降（−1）</th><th>破壞</th><th>能量</th><th>恢復所需守護符</th></tr></thead><tbody>
+<tr><td>+0 → +1</td><td>90%</td><td>9%</td><td>9.5%</td><td>0%</td><td>0.5%</td><td>1</td><td>1</td></tr>
+<tr><td>+1 → +2</td><td>85%</td><td>8.5%</td><td>14.2%</td><td>0%</td><td>0.8%</td><td>1</td><td>1</td></tr>
+<tr><td>+2 → +3</td><td>78%</td><td>7.8%</td><td>21%</td><td>0%</td><td>1%</td><td>1</td><td>1</td></tr>
+<tr><td>+3 → +4</td><td>70%</td><td>7%</td><td>22.8%</td><td>6%</td><td>1.2%</td><td>1</td><td>1</td></tr>
+<tr><td>+4 → +5</td><td>62%</td><td>6.2%</td><td>26.5%</td><td>10%</td><td>1.5%</td><td>1</td><td>1</td></tr>
+<tr><td>+5 → +6</td><td>54%</td><td>5.4%</td><td>29.2%</td><td>15%</td><td>1.8%</td><td>1</td><td>1</td></tr>
+<tr><td>+6 → +7</td><td>46%</td><td>4.6%</td><td>32%</td><td>20%</td><td>2%</td><td>1</td><td>1</td></tr>
+<tr><td>+7 → +8</td><td>40%</td><td>4%</td><td>33%</td><td>24%</td><td>3%</td><td>2</td><td>1</td></tr>
+<tr><td>+8 → +9</td><td>34%</td><td>3.4%</td><td>33.5%</td><td>28%</td><td>4.5%</td><td>2</td><td>1</td></tr>
+<tr><td>+9 → +10</td><td>29%</td><td>2.9%</td><td>35%</td><td>30%</td><td>6%</td><td>2</td><td>2</td></tr>
+<tr><td>+10 → +11</td><td>8.4%</td><td>0.84%</td><td>51.6%</td><td>32%</td><td>8%</td><td>3</td><td>2</td></tr>
+<tr><td>+11 → +12</td><td>7.35%</td><td>0.735%</td><td>49.65%</td><td>33%</td><td>10%</td><td>3</td><td>2</td></tr>
+<tr><td>+12 → +13</td><td>6.3%</td><td>0.63%</td><td>47.7%</td><td>34%</td><td>12%</td><td>3</td><td>3</td></tr>
+<tr><td>+13 → +14</td><td>5.25%</td><td>0.525%</td><td>45.75%</td><td>35%</td><td>14%</td><td>4</td><td>3</td></tr>
+<tr><td>+14 → +15</td><td>4.2%</td><td>0.42%</td><td>44.8%</td><td>35%</td><td>16%</td><td>4</td><td>3</td></tr>
+<tr><td>+15 → +16</td><td>3.15%</td><td>0.315%</td><td>44.85%</td><td>35%</td><td>17%</td><td>4</td><td>4</td></tr>
+<tr><td>+16 → +17</td><td>2.45%</td><td>0.245%</td><td>44.55%</td><td>35%</td><td>18%</td><td>5</td><td>4</td></tr>
+<tr><td>+17 → +18</td><td>1.75%</td><td>0.175%</td><td>44.25%</td><td>35%</td><td>19%</td><td>5</td><td>4</td></tr>
+<tr><td>+18 → +19</td><td>1.225%</td><td>0.1225%</td><td>44.275%</td><td>35%</td><td>19.5%</td><td>5</td><td>5</td></tr>
+<tr><td>+19 → +20</td><td>0.875%</td><td>0%</td><td>44.125%</td><td>35%</td><td>20%</td><td>6</td><td>5</td></tr>
+</tbody></table></div></details>
+<ul>
+<li>四捨五入前，成功、維持、下降、破壞合計為 100%。大成功占成功的 10%，不可另外相加。+19→+20 沒有大成功。一般委託強化上限為 +20。</li>
+<li>能量為該階段每次強化的消耗；守護符為破壞後以相同階段恢復所需數量。魔法鐵砧的放置收入計算不套用此熟練機率表。</li>
+</ul>
+<h2>熟練與其他機率補正的套用方式</h2>
+<ul>
+<li>熟練進度 t=(Lv−1)/49；見習比例 n=1−t；挑戰基準 F=3+floor((Lv−1)×12/49)；超出階段 o=max(目前強化+1−F,0)。F 不是硬性上限，低等級也能挑戰更高階段。</li>
+<li>成功=min(基礎成功×精煉倍率+秘傳／特性加成+連續失敗次數×0.02,1)×(0.72+0.28t)/(1+0.75on)。破壞=(基礎破壞+(0.025+0.005×min(o,6))n)×破壞倍率。下降=基礎下降+0.03×min(o,3)n。</li>
+<li>若成功、下降、破壞合計超過 1，先減少下降，再減少破壞；維持為剩餘比例。基礎機率表即上方 Lv.50 表，精煉區間須還原 ×0.35。</li>
+<li>鎚子精煉：+10～+13 使用魔獸鱗片，+14 起使用龍鱗。倍率為 ×0.35→0.5→0.65→0.8→0.9→1。淬火秘傳每項增加成功 2 個百分點，工匠之手特性每級增加 1 個百分點，之後再套用熟練倍率。</li>
+<li>防火花秘傳每項將破壞機率乘以 0.85；堅固鐵砧特性每級累計降低 8%。最終倍率為 (1−0.08×特性等級)×0.85^(已習得防火花秘傳數)。同一裝備連續失敗補正最多計 5 次，成功後重置。最終適用機率請以遊戲內強化欄為準。</li>
+</ul>
+<h2 id="my-weapon">我的武器（名人堂，1.2.0 起）</h2>
+<p>1.3.1 的「我的武器」伺服器機率與費用維持 1.2.0 不變。每次伺服器確認的強化都與一般強化相同，提供 1 點熟練經驗，但熟練等級不會改變下方的伺服器機率。</p>
+<p>「我的武器」與客人委託分開：玩家選擇武器種類親手打造，並可強化至 +30。紀錄會登上名人堂（鐵匠鋪之間的排名）。</p>
+<ul>
+  <li><strong>結果由伺服器決定。</strong>按下強化時，名人堂伺服器會依下表機率決定並儲存結果，遊戲只顯示結果。關閉 App 或還原存檔都不會改變結果。</li>
+  <li><strong>不可使用守護符、不可復原。</strong>我的武器不能使用守護符、取消下降／破壞、重新擲骰或恢復先前狀態。破壞後該武器即結束（最高紀錄會保留），需重新打造。</li>
+  <li><strong>所有人機率相同。</strong>秘傳、特性、鐵鎚精煉、鐵匠熟練、連敗補正與大成功都不適用於我的武器。廣告與購買也不會改變此機率。</li>
+  <li><strong>費用</strong>從榮譽金庫支付（每完成一件委託，另外存入該委託金幣 30% 的金幣，每件有上限）。下表「金庫費用」為目前地點新武器價值的倍數；打造需 20 倍。強化也會消耗強化能量。</li>
+  <li>+21 ～ +25 為「超越」等級，+26 ～ +30 為「太初」等級。</li>
+</ul>
+<div class="wrap">
+<table>
+  <thead>
+    <tr><th>強化</th><th>成功</th><th>維持</th><th>下降（−1）</th><th>破壞</th><th>金庫費用（倍）</th><th>能量</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>+0 → +1</td><td>90%</td><td>10%</td><td>0%</td><td>0%</td><td>0.5</td><td>1</td></tr>
+    <tr><td>+1 → +2</td><td>85%</td><td>15%</td><td>0%</td><td>0%</td><td>0.65</td><td>1</td></tr>
+    <tr><td>+2 → +3</td><td>80%</td><td>20%</td><td>0%</td><td>0%</td><td>0.85</td><td>1</td></tr>
+    <tr><td>+3 → +4</td><td>75%</td><td>22%</td><td>3%</td><td>0%</td><td>1.1</td><td>1</td></tr>
+    <tr><td>+4 → +5</td><td>70%</td><td>25%</td><td>5%</td><td>0%</td><td>1.43</td><td>1</td></tr>
+    <tr><td>+5 → +6</td><td>64%</td><td>29%</td><td>7%</td><td>0%</td><td>1.86</td><td>1</td></tr>
+    <tr><td>+6 → +7</td><td>58%</td><td>33.7%</td><td>8%</td><td>0.3%</td><td>2.41</td><td>1</td></tr>
+    <tr><td>+7 → +8</td><td>52%</td><td>38.5%</td><td>9%</td><td>0.5%</td><td>3.14</td><td>2</td></tr>
+    <tr><td>+8 → +9</td><td>46%</td><td>43.3%</td><td>10%</td><td>0.7%</td><td>4.08</td><td>2</td></tr>
+    <tr><td>+9 → +10</td><td>40%</td><td>48.1%</td><td>11%</td><td>0.9%</td><td>5.3</td><td>2</td></tr>
+    <tr><td>+10 → +11</td><td>34%</td><td>52.9%</td><td>12%</td><td>1.1%</td><td>6.89</td><td>3</td></tr>
+    <tr><td>+11 → +12</td><td>29%</td><td>56.7%</td><td>13%</td><td>1.3%</td><td>8.96</td><td>3</td></tr>
+    <tr><td>+12 → +13</td><td>25%</td><td>59.5%</td><td>14%</td><td>1.5%</td><td>11.65</td><td>3</td></tr>
+    <tr><td>+13 → +14</td><td>21%</td><td>62.3%</td><td>15%</td><td>1.7%</td><td>15.14</td><td>4</td></tr>
+    <tr><td>+14 → +15</td><td>18%</td><td>64.1%</td><td>16%</td><td>1.9%</td><td>19.69</td><td>4</td></tr>
+    <tr><td>+15 → +16</td><td>15%</td><td>65.9%</td><td>17%</td><td>2.1%</td><td>25.59</td><td>4</td></tr>
+    <tr><td>+16 → +17</td><td>12%</td><td>67.7%</td><td>18%</td><td>2.3%</td><td>33.27</td><td>5</td></tr>
+    <tr><td>+17 → +18</td><td>9.5%</td><td>69%</td><td>19%</td><td>2.5%</td><td>43.25</td><td>5</td></tr>
+    <tr><td>+18 → +19</td><td>7.5%</td><td>69.8%</td><td>20%</td><td>2.7%</td><td>56.23</td><td>5</td></tr>
+    <tr><td>+19 → +20</td><td>5.5%</td><td>71.5%</td><td>20%</td><td>3%</td><td>73.1</td><td>6</td></tr>
+    <tr><td>+20 → +21</td><td>1.2%</td><td>75.8%</td><td>20%</td><td>3%</td><td>95.02</td><td>6</td></tr>
+    <tr><td>+21 → +22</td><td>1%</td><td>75.8%</td><td>20%</td><td>3.2%</td><td>123.53</td><td>6</td></tr>
+    <tr><td>+22 → +23</td><td>0.9%</td><td>75.7%</td><td>20%</td><td>3.4%</td><td>160.59</td><td>7</td></tr>
+    <tr><td>+23 → +24</td><td>0.8%</td><td>75.6%</td><td>20%</td><td>3.6%</td><td>208.77</td><td>7</td></tr>
+    <tr><td>+24 → +25</td><td>0.7%</td><td>75.5%</td><td>20%</td><td>3.8%</td><td>271.4</td><td>7</td></tr>
+    <tr><td>+25 → +26</td><td>0.6%</td><td>72.9%</td><td>22%</td><td>4.5%</td><td>352.82</td><td>8</td></tr>
+    <tr><td>+26 → +27</td><td>0.5%</td><td>72.5%</td><td>22%</td><td>5%</td><td>458.67</td><td>8</td></tr>
+    <tr><td>+27 → +28</td><td>0.4%</td><td>72.1%</td><td>22%</td><td>5.5%</td><td>596.27</td><td>8</td></tr>
+    <tr><td>+28 → +29</td><td>0.35%</td><td>71.65%</td><td>22%</td><td>6%</td><td>775.15</td><td>9</td></tr>
+    <tr><td>+29 → +30</td><td>0.3%</td><td>71.2%</td><td>22%</td><td>6.5%</td><td>1007.69</td><td>9</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>聯絡我們</h2>
+<p>PAITITI GAMES · <a href="mailto:paititiplay@gmail.com">paititiplay@gmail.com</a> · <a href="privacy.html">隱私權政策（韓文・英文）</a> · <a href="terms.html">使用條款（韓文・英文）</a> · <a href="taiwan.html">臺灣分級與服務資訊</a></p>
+</body>
+</html>
