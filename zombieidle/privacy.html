@@ -26,13 +26,15 @@
 <p>PAITITI GAMES(이하 "개발자")는 모바일 게임 「대장님, 좀비가 옵니다」(이하 "게임")를 이용하는 분의 개인정보를 소중히 다룹니다.</p>
 
 <h2>1. 개발자가 처리하는 개인정보</h2>
-<p>게임은 일반 플레이 중 이름, 이메일, 전화번호를 수집하지 않습니다. 회원 가입이나 로그인이 없고, 개발자의 서버도 없습니다. 지원되는 Android 버전에서는 보상형 광고, 광고 동의 설정과 Google Play 결제를 처리할 때 인터넷을 사용합니다.</p>
+<p>게임은 일반 플레이 중 이름, 이메일, 전화번호를 수집하지 않습니다. 회원 가입이나 로그인이 없고, 개발자의 서버도 없습니다. 지원되는 Android 버전에서는 보상형 광고, 광고 동의 설정, 앱 이용 분석과 Google Play 결제를 위해 인터넷을 사용합니다.</p>
 
 <h2>2. 게임 진행 정보의 저장</h2>
 <p>고철, 통조림, 강화 단계, 되찾은 구역, 장비, 훈장 등 게임 진행 정보는 이용자의 기기 안에 저장됩니다. 기기의 Google 백업이 켜져 있으면 Android 자동 백업으로 이용자의 Google 계정에도 백업될 수 있으며, 개발자는 이 백업을 볼 수 없습니다. 진행 정보는 개발자에게 보내지 않습니다.</p>
 
-<h2>3. 보상형 광고와 Google의 정보 처리</h2>
+<h2>3. 보상형 광고, 이용 분석과 Google의 정보 처리</h2>
 <p>Android 0.5.1부터 Google AdMob의 Google Mobile Ads SDK와 Google User Messaging Platform을 사용합니다. 이용자는 게임 안에서 보상형 광고 시청을 선택할 수 있습니다. SDK는 광고 제공과 실적 측정, 진단 및 광고 부정 사용 방지를 위해 IP 주소(대략적인 위치를 추정하는 데 사용), 앱 실행·탭·동영상 시청 등 상호작용, 오류·성능 진단 정보, Android 광고 ID 및 앱 세트 ID 등 식별자를 수집하고 Google과 공유할 수 있습니다. 전송되는 정보는 암호화됩니다. Google의 처리 및 보관에 관한 설명은 <a href="https://policies.google.com/technologies/partner-sites?hl=ko">Google 파트너 사이트 및 앱에서 수집한 정보의 사용</a>에서 확인할 수 있습니다.</p>
+
+<p>Android 0.8.15 배포부터 Google Analytics for Firebase를 사용합니다. Google은 첫 실행과 세션, 앱 버전 및 기기 정보, 앱 설치를 구분하는 식별자, 광고 노출 등의 정보를 받아 앱 이용 현황과 광고 수익을 집계합니다. 이름, 이메일, 게임 저장 내용과 구매 토큰을 이 분석 서비스에 보내지 않습니다. 자세한 내용은 <a href="https://firebase.google.com/support/privacy?hl=ko">Firebase 개인정보 보호 안내</a>에서 확인할 수 있습니다.</p>
 
 <h2>4. Google Play 결제</h2>
 <p>통조림 충전을 지원하는 Android 버전에서는 Google Play 결제로 통조림을 1회 구매할 수 있습니다. 결제와 결제 수단 정보는 Google이 처리합니다. 게임은 Google Play에서 상품 ID, 구매 상태, 구매 서명과 구매 토큰을 받아 통조림 지급을 확인하고, 지급을 마치면 Google Play에 처리 완료를 알립니다. 중복 지급을 막기 위해 구매 토큰을 해시 처리한 식별값을 통조림 잔액과 함께 기기에 저장합니다. 게임은 구매 정보를 개발자 서버로 보내지 않습니다. Google의 결제 정보 처리 방식은 <a href="https://policies.google.com/privacy?hl=ko">Google 개인정보처리방침</a>에서 확인할 수 있습니다.</p>
@@ -58,6 +60,7 @@
   <li>Captain, Zombies Are Coming! ("the Game") does not collect your name, email address or phone number during normal gameplay. The Game has no sign-up, login or developer server. Supported Android versions use the internet for rewarded ads, ad consent and Google Play Billing.</li>
   <li>Game progress, including scrap, cans, upgrade levels, recaptured zones, gear and medals, is stored on your device. If Google backup is on, Android Auto Backup may also back it up to your Google account. PAITITI GAMES cannot see that backup, and the Game does not send your progress to us.</li>
   <li>Starting with Android 0.5.1, the Game uses the Google Mobile Ads SDK and Google User Messaging Platform for AdMob rewarded ads and consent. You choose whether to watch rewarded ads. The SDK may collect and share with Google your IP address (which can be used to estimate approximate location), interactions such as app launches, taps and video views, crash and performance diagnostics, and identifiers such as the Android advertising ID and app set ID. Google uses this data for advertising, measurement, diagnostics and fraud prevention and encrypts it in transit. See <a href="https://policies.google.com/technologies/partner-sites?hl=en">how Google uses information from partner sites and apps</a> for details on its handling and retention practices.</li>
+  <li>Starting with the release of Android version 0.8.15, the Game uses Google Analytics for Firebase. Google processes first opens, sessions, app and device information, identifiers that distinguish app installations, and ad impressions to measure app use and ad revenue. We do not send names, email addresses, game saves or purchase tokens to this analytics service. See <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a> for details.</li>
   <li>On Android versions that support can packs, you can buy them as one-time purchases through Google Play Billing. Google handles payment and payment method information. The Game receives the product ID, purchase status, purchase signature and purchase token from Google Play, checks whether to grant the cans, and tells Google Play when delivery is complete. It stores a hash of the purchase token with your can balance on your device to prevent duplicate delivery. The Game does not send purchase information to a developer server. See the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a> for details about how Google processes payment information.</li>
   <li>Uninstalling the Game removes progress from that device. Where available, use Advertising Privacy Settings in the Shop to review or change consent. You can also reset or delete your advertising ID in Android settings. Requests can be sent to the contact below and will be answered within 10 days.</li>
   <li>The Game is not directed to children under 13 and does not knowingly collect their information.</li>
