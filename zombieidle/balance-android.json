@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "package": "com.paititigames.zombieidle",
-  "revision": 1,
+  "revision": 2,
   "values": {
     "ranks": {
       "F": {
@@ -98,13 +98,13 @@
     ],
     "enemy": {
       "base": 18,
-      "earlyGrowth": 1.2,
-      "midStage": 30,
-      "midGrowth": 1.24,
+      "earlyGrowth": 1.36,
+      "midStage": 35,
+      "midGrowth": 1.23,
       "lateStage": 60,
       "lateGrowth": 1.109,
       "bossBase": 7,
-      "bossPerStage": 0.67
+      "bossPerStage": 0.5
     },
     "progression": {
       "goldPerKill": 4,
