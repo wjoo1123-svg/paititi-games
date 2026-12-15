@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "package": "com.paititigames.antdominion",
+  "revision": 1,
+  "values": {
+    "ranks": {
+      "F": {
+        "level": 0,
+        "cleared": 0,
+        "mult": 1
+      },
+      "E": {
+        "level": 8,
+        "cleared": 6,
+        "mult": 1.6
+      },
+      "D": {
+        "level": 18,
+        "cleared": 18,
+        "mult": 2.5
+      },
+      "C": {
+        "level": 30,
+        "cleared": 32,
+        "mult": 4
+      },
+      "B": {
+        "level": 45,
+        "cleared": 48,
+        "mult": 6.5
+      },
+      "A": {
+        "level": 62,
+        "cleared": 66,
+        "mult": 10.5
+      },
+      "S": {
+        "level": 80,
+        "cleared": 84,
+        "mult": 17
+      }
+    },
+    "training": {
+      "attack": {
+        "cost": 20,
+        "grow": 1.12,
+        "max": 210
+      },
+      "speed": {
+        "cost": 120,
+        "grow": 1.2,
+        "max": 100
+      },
+      "crit": {
+        "cost": 150,
+        "grow": 1.22,
+        "max": 110
+      },
+      "critDamage": {
+        "cost": 120,
+        "grow": 1.17,
+        "max": 140
+      }
+    },
+    "acts": [
+      {
+        "hp": 1,
+        "hpGrowth": 1,
+        "gold": 1,
+        "goldGrowth": 1,
+        "exp": 1,
+        "expGrowth": 1
+      },
+      {
+        "hp": 1.04,
+        "hpGrowth": 1.0495,
+        "gold": 1,
+        "goldGrowth": 1.005,
+        "exp": 1,
+        "expGrowth": 1.005
+      },
+      {
+        "hp": 129.97,
+        "hpGrowth": 1.0265,
+        "gold": 2,
+        "goldGrowth": 1.005,
+        "exp": 2,
+        "expGrowth": 1.005
+      },
+      {
+        "hp": 1762.4,
+        "hpGrowth": 1.052,
+        "gold": 49.35,
+        "goldGrowth": 1.008,
+        "exp": 131.6,
+        "expGrowth": 1.008
+      }
+    ],
+    "enemy": {
+      "base": 18,
+      "earlyGrowth": 1.2,
+      "midStage": 30,
+      "midGrowth": 1.24,
+      "lateStage": 60,
+      "lateGrowth": 1.109,
+      "bossBase": 7,
+      "bossPerStage": 0.67
+    },
+    "progression": {
+      "goldPerKill": 4,
+      "goldGrowth": 1.1,
+      "goldBoost": 8,
+      "expPerKill": 2,
+      "expGrowth": 1.09,
+      "expBoost": 2.5,
+      "boostStages": 10,
+      "bossGoldKills": 15,
+      "maxLevel": 190,
+      "expToNext": 8,
+      "expToNextGrowth": 1.14
+    },
+    "stats": {
+      "attackBase": 16,
+      "attackPerLevel": 2,
+      "attackPerUpgrade": 3,
+      "attackGrowth": 1.03,
+      "speedBase": 1,
+      "speedPerUpgrade": 0.02,
+      "critBase": 0.05,
+      "critPerUpgrade": 0.005,
+      "critDamageBase": 1.5,
+      "critDamagePerUpgrade": 0.05
+    },
+    "rewards": {
+      "startGold": 200,
+      "startGems": 100,
+      "firstGateGems": 350,
+      "bossGemsFirst": 10,
+      "bossGemsRepeat": 3,
+      "drawOne": 50,
+      "drawTen": 450,
+      "adGems": 40,
+      "adGemLimit": 5,
+      "adDrawLimit": 1,
+      "retryLimit": 10
+    },
+    "weekly": {
+      "bosses": {
+        "target": 30,
+        "reward": 100
+      },
+      "draws": {
+        "target": 50,
+        "reward": 100
+      },
+      "upgrades": {
+        "target": 100,
+        "reward": 100
+      }
+    },
+    "combat": {
+      "killsFirst": 10,
+      "killsMax": 25,
+      "killsRamp": 20,
+      "bossTime": 30,
+      "promotionTime": 40,
+      "promotionHp": 2.2,
+      "closingTime": 3,
+      "huntMin": 1.6,
+      "huntMax": 2.6,
+      "huntLog": 0.7
+    },
+    "offline": {
+      "offlineHours": 8,
+      "offlineMinSec": 120,
+      "offlineRate": 0.7,
+      "offlineMaxKills": 2.2
+    },
+    "attendance": [
+      100,
+      100,
+      50,
+      150,
+      150,
+      150,
+      100,
+      150,
+      150,
+      100,
+      200,
+      200,
+      200,
+      100,
+      200,
+      200,
+      100,
+      200,
+      200,
+      250,
+      150,
+      250,
+      250,
+      150,
+      250,
+      250,
+      300,
+      150,
+      300,
+      300
+    ]
+  }
+}
