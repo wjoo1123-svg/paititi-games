@@ -1,6 +1,6 @@
 {
   "schema": 1,
   "package": "com.paititigames.relightcity",
-  "minimum_version_code": 1,
-  "store_ready": false
+  "minimum_version_code": 5,
+  "store_ready": true
 }
