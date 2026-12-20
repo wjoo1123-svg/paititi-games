@@ -1,6 +1,6 @@
 {
   "platform": "android",
   "packageName": "com.paititigames.runburstidle",
-  "minVersionCode": 20,
-  "latestVersionCode": 20
+  "minVersionCode": 22,
+  "latestVersionCode": 22
 }

@@ -2,6 +2,6 @@
   "schema": 1,
   "package": "com.paititigames.zombieidle",
   "track": "production",
-  "minVersionCode": 31,
-  "latestVersionCode": 31
+  "minVersionCode": 33,
+  "latestVersionCode": 33
 }
